@@ -1802,3 +1802,5 @@
 {"ev":"out","t":"2026-12-01T16:57:34","note":"Move units/pipes/wires"}
 {"ev":"in","t":"2026-12-02T07:59:09","project":"dxpro","task":"Move units/pipes/wires"}
 {"ev":"out","t":"2026-12-02T09:32:35","note":"Move units/pipes/wires"}
+{"ev":"in","t":"2026-12-02T09:32:35","project":"dxpro"}
+{"ev":"out","t":"2026-12-02T09:32:40","note":"dxpro weekly"}
