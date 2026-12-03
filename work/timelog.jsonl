@@ -1816,3 +1816,5 @@
 {"ev":"out","t":"2026-12-02T16:17:10","note":"Move units/pipes/wires"}
 {"ev":"in","t":"2026-12-02T16:17:11","project":"dxpro"}
 {"ev":"out","t":"2026-12-02T16:58:08","note":"default values fix"}
+{"ev":"in","t":"2026-12-03T07:33:24","project":"dxpro"}
+{"ev":"out","t":"2026-12-03T09:04:22","note":"MTP hr box fix"}
