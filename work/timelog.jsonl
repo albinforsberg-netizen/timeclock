@@ -1832,3 +1832,9 @@
 {"ev":"out","t":"2026-12-03T16:38:03","note":"Consultant image"}
 {"ev":"in","t":"2026-12-04T07:32:16","project":"dxpro","task":"Consultant image"}
 {"ev":"out","t":"2026-12-04T11:38:29","note":"Consultant image"}
+{"ev":"in","t":"2026-12-04T11:38:29","project":"dxpro"}
+{"ev":"break","t":"2026-12-04T12:06:17"}
+{"ev":"in","t":"2026-12-04T12:57:19","project":"dxpro"}
+{"ev":"break","t":"2026-12-04T16:06:32"}
+{"ev":"in","t":"2026-12-04T16:06:34","project":"dxpro"}
+{"ev":"out","t":"2026-12-04T16:06:46","note":"principle dxf export"}
