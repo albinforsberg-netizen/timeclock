@@ -1802,7 +1802,7 @@
 {"ev":"out","t":"2026-12-01T16:57:34","note":"Move units/pipes/wires"}
 {"ev":"in","t":"2026-12-02T07:59:09","project":"dxpro","task":"Move units/pipes/wires"}
 {"ev":"out","t":"2026-12-02T09:32:35","note":"Move units/pipes/wires"}
-{"ev":"in","t":"2026-12-02T09:00:35","project":"dxpro"}
+{"ev":"in","t":"2026-12-02T09:32:35","project":"dxpro"}
 {"ev":"out","t":"2026-12-02T09:34:55","note":"dxpro weekly"}
 {"ev":"in","t":"2026-12-02T09:34:55","project":"dxpro"}
 {"ev":"out","t":"2026-12-02T10:12:59","note":"Move units/pipes/wires"}
@@ -1823,4 +1823,12 @@
 {"ev":"in","t":"2026-12-03T11:04:45","project":"dxpro"}
 {"ev":"break","t":"2026-12-03T11:36:12"}
 {"ev":"in","t":"2026-12-03T12:15:13","project":"dxpro"}
-{"ev":"out","t":"2026-12-03T16:38:03","note":"tbd"}
+{"ev":"out","t":"2026-12-03T13:00:21","note":"Movable components"}
+{"ev":"in","t":"2026-12-03T13:00:22","project":"Divid - Utbildning"} 
+{"ev":"out","t":"2026-12-03T15:00:44","note":"Claude föreläsning"}
+{"ev":"in","t":"2026-12-03T15:00:44","project":"Divid - Internt"}
+{"ev":"out","t":"2026-12-03T16:00:03","note":"Månadsmöte"}
+{"ev":"in","t":"2026-12-03T16:00:44","project":"dxpro"}
+{"ev":"out","t":"2026-12-03T16:38:03","note":"Consultant image"}
+{"ev":"in","t":"2026-12-04T07:32:16","project":"dxpro","task":"Consultant image"}
+{"ev":"out","t":"2026-12-04T11:38:29","note":"Consultant image"}
