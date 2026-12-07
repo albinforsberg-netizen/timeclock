@@ -1835,8 +1835,6 @@
 {"ev":"in","t":"2026-12-04T11:38:29","project":"dxpro"}
 {"ev":"break","t":"2026-12-04T12:06:17"}
 {"ev":"in","t":"2026-12-04T12:57:19","project":"dxpro"}
-{"ev":"break","t":"2026-12-04T16:06:32"}
-{"ev":"in","t":"2026-12-04T16:06:34","project":"dxpro"}
-{"ev":"out","t":"2026-12-04T16:06:46","note":"principle dxf export"}
-{"ev":"in","t":"2026-12-04T16:06:46","project":"dxpro"}
-{"ev":"out","t":"2026-12-07T08:25:11","note":"principle dxf export"}
+{"ev":"break","t":"2026-12-04T13:20:42"}
+{"ev":"in","t":"2026-12-04T14:00:43","project":"dxpro"}
+{"ev":"out","t":"2026-12-04T16:20:46","note":"principle dxf export"}{"ev":"in","t":"2026-12-07T08:36:11","project":"dxpro","task":"principle dxf export"}
