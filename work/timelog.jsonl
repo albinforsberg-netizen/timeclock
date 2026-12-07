@@ -1838,3 +1838,5 @@
 {"ev":"break","t":"2026-12-04T16:06:32"}
 {"ev":"in","t":"2026-12-04T16:06:34","project":"dxpro"}
 {"ev":"out","t":"2026-12-04T16:06:46","note":"principle dxf export"}
+{"ev":"in","t":"2026-12-04T16:06:46","project":"dxpro"}
+{"ev":"out","t":"2026-12-07T08:25:11","note":"principle dxf export"}
