@@ -1842,4 +1842,6 @@
 {"ev":"in","t":"2026-12-07T09:16:14","project":"dxpro"}
 {"ev":"out","t":"2026-12-07T11:12:58","note":"SVK alert"}
 {"ev":"in","t":"2026-12-07T11:12:58","project":"utbildning"}
-{"ev":"out","t":"2026-12-07T11:36:49","note":"Sustainability at Systemair"}
+{"ev":"out","t":"2026-12-07T11:30:49","note":"Sustainability at Systemair"}
+{"ev":"in","t":"2026-12-07T11:30:49","project":"utbildning"}
+{"ev":"out","t":"2026-12-07T12:09:23","note":"Systemairs Code of Conduct"}
