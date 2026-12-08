@@ -840,3 +840,6 @@
 {"start":"2026-12-07T16:54:29","end":"2026-12-07T16:54:44","app":"Firefox","title":"sys-refrigeration_outdoor_units — Mozilla Firefox"}
 {"start":"2026-12-07T16:54:44","end":"2026-12-07T16:55:19","app":"Windows Terminal Host","title":"Ubuntu"}
 {"start":"2026-12-07T16:55:19","end":"2026-12-07T16:56:54","app":"Firefox","title":"sys-refrigeration_outdoor_units — Mozilla Firefox"}
+{"start":"2026-12-07T16:56:54","end":"2026-12-07T16:57:04","app":"Margin","title":"Time — Margin"}
+{"start":"2026-12-07T16:57:04","end":"2026-12-07T16:57:29","app":"Margin","title":"Day report — Margin"}
+{"start":"2026-12-07T16:57:29","end":"2026-12-07T16:57:34","app":"SearchHost","title":"Sök"}
