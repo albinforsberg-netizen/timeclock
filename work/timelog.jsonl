@@ -1850,8 +1850,8 @@
 {"ev":"out","t":"2026-12-07T16:23:28","note":"Fixes for text, layouts"}
 {"ev":"in","t":"2026-12-07T16:23:29","project":"refpro"}
 {"ev":"out","t":"2026-12-07T16:56:57","note":"A2L"}
-{"ev":"in","t":"2026-12-08T08:00:56","project":"refpro","task":"Drawing estimate"}
-{"ev":"out","t":"2026-12-08T09:18:54","note":"Drawing estimate"}
+{"ev":"in","t":"2026-12-08T08:00:56","project":"refpro","task":"Estimation"}
+{"ev":"out","t":"2026-12-08T09:18:54","note":"Estimation"}
 {"ev":"in","t":"2026-12-08T09:18:54","project":"refpro"}
 {"ev":"out","t":"2026-12-08T09:41:49","note":"Exchange unit modal fix"}
 {"ev":"in","t":"2026-12-08T09:41:49","project":"refpro"}
@@ -1864,3 +1864,5 @@
 {"ev":"break","t":"2026-12-08T12:02:43"}
 {"ev":"in","t":"2026-12-08T12:59:12","project":"refpro"}
 {"ev":"out","t":"2026-12-08T14:00:17","note":"Fixes"}
+{"ev":"in","t":"2026-12-08T14:00:17","project":"refpro"}
+{"ev":"out","t":"2026-12-08T15:59:31","note":"Tech spec"}
