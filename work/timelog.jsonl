@@ -1856,3 +1856,5 @@
 {"ev":"out","t":"2026-12-08T09:41:49","note":"Exchange unit modal fix"}
 {"ev":"in","t":"2026-12-08T09:41:49","project":"refpro"}
 {"ev":"out","t":"2026-12-08T11:05:00","note":"Estimation"}
+{"ev":"in","t":"2026-12-08T11:05:00","project":"utbildning"}
+{"ev":"out","t":"2026-12-08T11:39:58","note":"Anit-Corruption Training"}
