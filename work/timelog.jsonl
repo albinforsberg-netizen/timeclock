@@ -1860,3 +1860,7 @@
 {"ev":"out","t":"2026-12-08T11:39:58","note":"Anit-Corruption Training"}
 {"ev":"in","t":"2026-12-08T11:39:58","project":"utbildning"}
 {"ev":"out","t":"2026-12-08T11:51:28","note":"Diversityh and Inclusion at Systemair"}
+{"ev":"in","t":"2026-12-08T11:51:29","project":"refpro"}
+{"ev":"break","t":"2026-12-08T12:02:43"}
+{"ev":"in","t":"2026-12-08T12:59:12","project":"refpro"}
+{"ev":"out","t":"2026-12-08T14:00:17","note":"Fixes"}
