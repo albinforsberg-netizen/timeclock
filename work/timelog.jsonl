@@ -1870,5 +1870,9 @@
 {"ev":"out","t":"2026-12-08T16:47:53","note":"Cybersecurity Essentials"}
 {"ev":"in","t":"2026-12-08T16:49:24","project":"refpro","task":"Tech spec"}
 {"ev":"out","t":"2026-12-08T17:00:26","note":"Tech spec"}
+{"ev":"in","t":"2026-12-09T08:00:17","project":"refpro","task":"Tech spec"}
+{"ev":"out","t":"2026-12-09T09:00:05","note":"Tech spec"}
 {"ev":"in","t":"2026-12-09T09:00:45","project":"dxpro","task":"dxpro weekly"}
 {"ev":"out","t":"2026-12-09T09:14:05","note":"dxpro weekly"}
+{"ev":"in","t":"2026-12-09T09:14:05","project":"refpro","task":"Tech spec"}
+{"ev":"out","t":"2026-12-09T11:23:35","note":"Tech spec"}
