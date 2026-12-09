@@ -1875,4 +1875,6 @@
 {"ev":"in","t":"2026-12-09T09:00:45","project":"dxpro","task":"dxpro weekly"}
 {"ev":"out","t":"2026-12-09T09:14:05","note":"dxpro weekly"}
 {"ev":"in","t":"2026-12-09T09:14:05","project":"refpro","task":"Tech spec"}
-{"ev":"out","t":"2026-12-09T11:23:35","note":"Tech spec"}
+{"ev":"out","t":"2026-12-09T10:30:35","note":"Tech spec"}
+{"ev":"in","t":"2026-12-09T10:30:36","project":"refpro"}
+{"ev":"out","t":"2026-12-09T11:36:34","note":"Refpro weekly"}
