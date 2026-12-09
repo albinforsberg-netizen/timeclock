@@ -1877,8 +1877,10 @@
 {"ev":"in","t":"2026-12-09T09:14:05","project":"refpro","task":"Tech spec"}
 {"ev":"out","t":"2026-12-09T10:30:35","note":"Tech spec"}
 {"ev":"in","t":"2026-12-09T10:30:36","project":"refpro"}
-{"ev":"out","t":"2026-12-09T11:36:34","note":"Refpro weekly"}
-{"ev":"in","t":"2026-12-09T11:36:38","project":"dxpro"}
+{"ev":"out","t":"2026-12-09T11:30:34","note":"Refpro weekly"}
+{"ev":"in","t":"2026-12-09T11:30:38","project":"refpro"}
 {"ev":"break","t":"2026-12-09T11:59:38"}
-{"ev":"in","t":"2026-12-09T12:59:45","project":"dxpro"}
+{"ev":"in","t":"2026-12-09T12:59:45","project":"refpro"}
 {"ev":"out","t":"2026-12-09T16:00:56","note":"Move label"}
+{"ev":"in","t":"2026-12-09T16:00:56","project":"refpro"}
+{"ev":"out","t":"2026-12-09T17:02:49","note":"Estimations"}

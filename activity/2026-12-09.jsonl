@@ -566,3 +566,86 @@
 {"start":"2026-12-09T15:48:58","end":"2026-12-09T15:53:58","app":"Claude","title":"Claude"}
 {"start":"2026-12-09T15:53:58","end":"2026-12-09T15:58:58","app":"Claude","title":"Claude"}
 {"start":"2026-12-09T15:58:58","end":"2026-12-09T16:00:48","app":"Claude","title":"Claude"}
+{"start":"2026-12-09T16:00:48","end":"2026-12-09T16:00:58","app":"Margin","title":"Time — Margin"}
+{"start":"2026-12-09T16:00:58","end":"2026-12-09T16:01:08","app":"Margin","title":"timelog.jsonl — Margin"}
+{"start":"2026-12-09T16:01:08","end":"2026-12-09T16:01:13","app":"Margin","title":"• timelog.jsonl — Margin"}
+{"start":"2026-12-09T16:01:13","end":"2026-12-09T16:01:18","app":"Margin","title":"Time — Margin"}
+{"start":"2026-12-09T16:01:18","end":"2026-12-09T16:01:28","app":"Margin","title":"Day report — Margin"}
+{"start":"2026-12-09T16:01:28","end":"2026-12-09T16:06:29","app":"Claude","title":"Claude"}
+{"start":"2026-12-09T16:06:29","end":"2026-12-09T16:07:49","app":"Claude","title":"Claude"}
+{"start":"2026-12-09T16:07:49","end":"2026-12-09T16:07:54","app":"Firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-09T16:07:54","end":"2026-12-09T16:10:44","app":"Claude","title":"Claude"}
+{"start":"2026-12-09T16:10:44","end":"2026-12-09T16:11:04","app":"Firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-09T16:11:04","end":"2026-12-09T16:16:04","app":"Claude","title":"Claude"}
+{"start":"2026-12-09T16:16:04","end":"2026-12-09T16:17:39","app":"Claude","title":"Claude"}
+{"start":"2026-12-09T16:17:39","end":"2026-12-09T16:17:43","app":"Microsoft Excel","title":"CO2 Charge Panasonic_Ver1.10 (6).xlsx - Excel"}
+{"start":"2026-12-09T16:27:39","end":"2026-12-09T16:27:44","app":"Microsoft Excel","title":"CO2 Charge Panasonic_Ver1.10 (6).xlsx - Excel"}
+{"start":"2026-12-09T16:27:44","end":"2026-12-09T16:27:49","app":"Microsoft Teams","title":"Chatt | Panasonic Standup | Divid AB | albin.forsberg@divid.se | Microsoft Teams"}
+{"start":"2026-12-09T16:27:49","end":"2026-12-09T16:27:54","app":"Microsoft Excel","title":"CO2 Charge Panasonic_Ver1.10 (6).xlsx - Excel"}
+{"start":"2026-12-09T16:27:54","end":"2026-12-09T16:27:59","app":"Claude","title":"Claude"}
+{"start":"2026-12-09T16:27:59","end":"2026-12-09T16:28:09","app":"Claude","title":"Claude · Speaker notes · 1 / 15"}
+{"start":"2026-12-09T16:28:09","end":"2026-12-09T16:28:19","app":"Claude","title":"Claude · Speaker notes · 2 / 15"}
+{"start":"2026-12-09T16:28:19","end":"2026-12-09T16:28:39","app":"Claude","title":"Claude · Speaker notes · 4 / 15"}
+{"start":"2026-12-09T16:28:39","end":"2026-12-09T16:28:59","app":"Claude","title":"Claude · Speaker notes · 5 / 15"}
+{"start":"2026-12-09T16:28:59","end":"2026-12-09T16:29:14","app":"Claude","title":"Claude · Speaker notes · 6 / 15"}
+{"start":"2026-12-09T16:29:14","end":"2026-12-09T16:29:24","app":"Claude","title":"Claude · Speaker notes · 7 / 15"}
+{"start":"2026-12-09T16:29:24","end":"2026-12-09T16:29:34","app":"Claude","title":"Claude · Speaker notes · 8 / 15"}
+{"start":"2026-12-09T16:29:34","end":"2026-12-09T16:29:39","app":"Claude","title":"Claude · Speaker notes · 9 / 15"}
+{"start":"2026-12-09T16:29:39","end":"2026-12-09T16:29:44","app":"Claude","title":"Claude · Speaker notes · 10 / 15"}
+{"start":"2026-12-09T16:29:44","end":"2026-12-09T16:30:09","app":"Claude","title":"Claude · Speaker notes · 11 / 15"}
+{"start":"2026-12-09T16:30:09","end":"2026-12-09T16:30:29","app":"Claude","title":"Claude · Speaker notes · 12 / 15"}
+{"start":"2026-12-09T16:30:29","end":"2026-12-09T16:30:34","app":"Claude","title":"Claude · Speaker notes · 13 / 15"}
+{"start":"2026-12-09T16:30:34","end":"2026-12-09T16:32:39","app":"Claude","title":"Claude · Speaker notes · 15 / 15"}
+{"start":"2026-12-09T16:32:39","end":"2026-12-09T16:32:44","app":"Claude","title":"Claude · Speaker notes"}
+{"start":"2026-12-09T16:32:44","end":"2026-12-09T16:33:04","app":"Claude","title":"Claude"}
+{"start":"2026-12-09T16:33:04","end":"2026-12-09T16:33:14","app":"Visual Studio Code","title":"accessories.test.ts (Working Tree) (accessories.test.ts) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-09T16:33:14","end":"2026-12-09T16:34:10","app":"Visual Studio Code","title":"spec.md - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-09T16:34:10","end":"2026-12-09T16:34:15","app":"Firefox","title":"Panasonic | Tavlor | Trello — Mozilla Firefox"}
+{"start":"2026-12-09T16:34:15","end":"2026-12-09T16:35:25","app":"Firefox","title":"Dx Pro Designer | Trello — Mozilla Firefox"}
+{"start":"2026-12-09T16:35:25","end":"2026-12-09T16:35:30","app":"Microsoft Teams","title":"Chatt | Panasonic Standup | Divid AB | albin.forsberg@divid.se | Microsoft Teams"}
+{"start":"2026-12-09T16:35:30","end":"2026-12-09T16:35:35","app":"Firefox","title":"Kalender — Mozilla Firefox"}
+{"start":"2026-12-09T16:35:35","end":"2026-12-09T16:35:40","app":"Firefox","title":"Logga in på ditt konto — Mozilla Firefox"}
+{"start":"2026-12-09T16:35:40","end":"2026-12-09T16:36:25","app":"Firefox","title":"Kalender — Mozilla Firefox"}
+{"start":"2026-12-09T16:36:25","end":"2026-12-09T16:36:30","app":"Firefox","title":"Min startsida - Tidrapport.Web — Mozilla Firefox"}
+{"start":"2026-12-09T16:36:30","end":"2026-12-09T16:36:45","app":"Firefox","title":"Index - Tidrapport.Web — Mozilla Firefox"}
+{"start":"2026-12-09T16:36:45","end":"2026-12-09T16:36:55","app":"Firefox","title":"Tidsrapportering - Tidrapport.Web — Mozilla Firefox"}
+{"start":"2026-12-09T16:36:55","end":"2026-12-09T16:37:05","app":"Microsoft Teams","title":"Chatt | Ref PRO | Panasonic Europe | albin.forsberg@divid.se | Microsoft Teams"}
+{"start":"2026-12-09T16:37:05","end":"2026-12-09T16:37:10","app":"Firefox","title":"Tidsrapportering - Tidrapport.Web — Mozilla Firefox"}
+{"start":"2026-12-09T16:37:10","end":"2026-12-09T16:37:15","app":"Margin","title":"timelog.jsonl — Margin"}
+{"start":"2026-12-09T16:37:15","end":"2026-12-09T16:37:20","app":"Margin","title":"• timelog.jsonl — Margin"}
+{"start":"2026-12-09T16:37:20","end":"2026-12-09T16:37:35","app":"Margin","title":"Day report — Margin"}
+{"start":"2026-12-09T16:37:35","end":"2026-12-09T16:39:15","app":"Firefox","title":"Tidsrapportering - Tidrapport.Web — Mozilla Firefox"}
+{"start":"2026-12-09T16:39:15","end":"2026-12-09T16:39:20","app":"Firefox","title":"panasonic · GitLab — Mozilla Firefox"}
+{"start":"2026-12-09T16:39:20","end":"2026-12-09T16:39:25","app":"Firefox","title":"panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-09T16:39:25","end":"2026-12-09T16:39:30","app":"Firefox","title":"Branches · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-09T16:39:30","end":"2026-12-09T16:39:35","app":"Firefox","title":"panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-09T16:39:35","end":"2026-12-09T16:39:40","app":"Firefox","title":"unit-tests (#533373) · Jobs · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-09T16:39:40","end":"2026-12-09T16:39:45","app":"Firefox","title":"Pipeline #217475 · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-09T16:39:45","end":"2026-12-09T16:39:50","app":"Firefox","title":"panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-09T16:39:50","end":"2026-12-09T16:40:40","app":"Claude","title":"Claude"}
+{"start":"2026-12-09T16:40:40","end":"2026-12-09T16:40:50","app":"Firefox","title":"Pipelines · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-09T16:40:50","end":"2026-12-09T16:41:00","app":"Firefox","title":"Branches · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-09T16:41:00","end":"2026-12-09T16:45:45","app":"Firefox","title":"Pipelines · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-09T16:45:45","end":"2026-12-09T16:47:10","app":"Claude","title":"Claude"}
+{"start":"2026-12-09T16:47:10","end":"2026-12-09T16:47:15","app":"Margin","title":"Day report — Margin"}
+{"start":"2026-12-09T16:47:15","end":"2026-12-09T16:47:20","app":"Claude","title":"Claude"}
+{"start":"2026-12-09T16:47:20","end":"2026-12-09T16:48:20","app":"Visual Studio Code","title":"spec.md - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-09T16:48:20","end":"2026-12-09T16:48:25","app":"Microsoft Teams","title":"Chatt | Ref PRO | Panasonic Europe | albin.forsberg@divid.se | Microsoft Teams"}
+{"start":"2026-12-09T16:48:25","end":"2026-12-09T16:48:30","app":"Microsoft Teams","title":"Chatt | Panasonic Standup | Divid AB | albin.forsberg@divid.se | Microsoft Teams"}
+{"start":"2026-12-09T16:48:30","end":"2026-12-09T16:50:40","app":"Visual Studio Code","title":"spec.md - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-09T16:50:40","end":"2026-12-09T16:52:15","app":"Claude","title":"Claude"}
+{"start":"2026-12-09T16:52:15","end":"2026-12-09T16:52:20","app":"Utforskaren","title":"CO2 - Sökresultat i Hämtade filer – Utforskaren"}
+{"start":"2026-12-09T16:52:20","end":"2026-12-09T16:52:25","app":"Utforskaren","title":"Skrivbord – Utforskaren"}
+{"start":"2026-12-09T16:52:25","end":"2026-12-09T16:52:40","app":"Visual Studio Code","title":"shared-drawing-plan.md - Visual Studio Code"}
+{"start":"2026-12-09T16:52:40","end":"2026-12-09T16:53:00","app":"Claude","title":"Claude"}
+{"start":"2026-12-09T16:53:00","end":"2026-12-09T16:53:10","app":"Firefox","title":"Tags · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-09T16:53:10","end":"2026-12-09T16:53:15","app":"Margin","title":"Day report — Margin"}
+{"start":"2026-12-09T16:53:15","end":"2026-12-09T16:53:20","app":"Microsoft Teams","title":"Chatt | Panasonic Standup | Divid AB | albin.forsberg@divid.se | Microsoft Teams"}
+{"start":"2026-12-09T16:53:20","end":"2026-12-09T16:55:20","app":"Margin","title":"Day report — Margin"}
+{"start":"2026-12-09T16:55:20","end":"2026-12-09T16:55:25","app":"Firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-09T16:55:25","end":"2026-12-09T16:55:30","app":"Firefox","title":"Dx Pro Designer | Trello — Mozilla Firefox"}
+{"start":"2026-12-09T16:55:30","end":"2026-12-09T16:55:40","app":"Firefox","title":"Tavlor | Trello — Mozilla Firefox"}
+{"start":"2026-12-09T16:55:40","end":"2026-12-09T16:55:45","app":"Firefox","title":"Teams function like in DX PRO på Refrigeration | Trello — Mozilla Firefox"}
+{"start":"2026-12-09T16:55:45","end":"2026-12-09T16:55:50","app":"Firefox","title":"Refrigeration | Trello — Mozilla Firefox"}
+{"start":"2026-12-09T16:55:50","end":"2026-12-09T16:56:31","app":"Claude","title":"Claude"}
+{"start":"2026-12-09T17:01:30","end":"2026-12-09T17:02:45","app":"Claude","title":"Claude"}
