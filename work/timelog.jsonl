@@ -1888,3 +1888,5 @@
 {"ev":"break","t":"2026-12-10T11:58:04"}
 {"ev":"in","t":"2026-12-10T13:10:01","project":"refpro"}
 {"ev":"out","t":"2026-12-10T13:45:22","note":"Tech spec"}
+{"ev":"in","t":"2026-12-10T13:45:23","project":"refpro"}
+{"ev":"out","t":"2026-12-10T14:44:43","note":"No ref calc on no evap"}
