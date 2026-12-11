@@ -1904,3 +1904,5 @@
 {"ev":"break","t":"2026-12-11T12:11:18"}
 {"ev":"in","t":"2026-12-11T12:58:22","project":"aquarea"}
 {"ev":"out","t":"2026-12-11T15:52:35","note":"Walkthrough"}
+{"ev":"in","t":"2026-12-11T15:52:35","project":"dxpro"}
+{"ev":"out","t":"2026-12-11T16:01:29","note":"Mounting room name toggle"}
