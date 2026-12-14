@@ -312,3 +312,428 @@
 {"start":"2026-12-14T11:17:17","end":"2026-12-14T11:17:22","app":"Microsoft Excel","title":"Spara som"}
 {"start":"2026-12-14T11:17:22","end":"2026-12-14T11:18:42","app":"Microsoft Excel","title":"aquarea-designer.xlsx - Excel"}
 {"start":"2026-12-14T11:18:42","end":"2026-12-14T11:18:52","app":"Claude","title":"Claude"}
+{"start":"2026-12-14T11:18:52","end":"2026-12-14T11:19:07","app":"Margin","title":"timelog.jsonl — Margin"}
+{"start":"2026-12-14T11:19:07","end":"2026-12-14T11:19:12","app":"Firefox","title":"Panasonic | Tavlor | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T11:19:12","end":"2026-12-14T11:19:17","app":"Firefox","title":"Dx Pro Designer | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T11:19:17","end":"2026-12-14T11:19:32","app":"Firefox","title":"Check anchor på Dx Pro Designer | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T11:19:32","end":"2026-12-14T11:19:37","app":"Windows Terminal Host","title":"Ubuntu"}
+{"start":"2026-12-14T11:19:37","end":"2026-12-14T11:19:57","app":"Claude","title":"Claude"}
+{"start":"2026-12-14T11:19:57","end":"2026-12-14T11:20:02","app":"Firefox","title":"panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T11:20:02","end":"2026-12-14T11:20:12","app":"Firefox","title":"integration-tests: [aquarea] (#534313) · Jobs · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T11:20:12","end":"2026-12-14T11:21:12","app":"Claude","title":"Claude"}
+{"start":"2026-12-14T11:21:12","end":"2026-12-14T11:21:37","app":"Visual Studio Code","title":"operational-cost.test.ts - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T11:21:37","end":"2026-12-14T11:21:42","app":"Visual Studio Code","title":".gitlab-ci.yml (Working Tree) (.gitlab-ci.yml) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T11:21:42","end":"2026-12-14T11:23:02","app":"Visual Studio Code","title":"index.ts (Working Tree) (index.ts) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T11:23:02","end":"2026-12-14T11:23:07","app":"Firefox","title":"panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T11:23:07","end":"2026-12-14T11:23:12","app":"Firefox","title":"Pipeline #218050 · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T11:23:12","end":"2026-12-14T11:23:17","app":"Firefox","title":"panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T11:23:17","end":"2026-12-14T11:23:27","app":"Microsoft Outlook","title":"Junk Email - Albin Forsberg - Outlook"}
+{"start":"2026-12-14T11:23:27","end":"2026-12-14T11:23:32","app":"Microsoft Outlook","title":"Github - Albin Forsberg - Outlook"}
+{"start":"2026-12-14T11:23:32","end":"2026-12-14T11:23:37","app":"Microsoft Outlook","title":"Gitlab - Albin Forsberg - Outlook"}
+{"start":"2026-12-14T11:23:37","end":"2026-12-14T11:23:42","app":"Firefox","title":"Pipeline #218050 · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T11:23:42","end":"2026-12-14T11:24:07","app":"Firefox","title":"integration-tests: [aquarea] (#534371) · Jobs · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T11:24:07","end":"2026-12-14T11:24:12","app":"Utforskaren","title":""}
+{"start":"2026-12-14T11:24:12","end":"2026-12-14T11:24:22","app":"Firefox","title":"Mozilla Firefox"}
+{"start":"2026-12-14T11:24:22","end":"2026-12-14T11:24:27","app":"Firefox","title":"Start - Microsoft Azure — Mozilla Firefox"}
+{"start":"2026-12-14T11:24:27","end":"2026-12-14T11:24:32","app":"Firefox","title":"kv-panasonic-aks - Microsoft Azure — Mozilla Firefox"}
+{"start":"2026-12-14T11:24:32","end":"2026-12-14T11:24:37","app":"Firefox","title":"Pipeline #218050 · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T11:24:37","end":"2026-12-14T11:24:42","app":"Firefox","title":"panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T11:24:42","end":"2026-12-14T11:24:57","app":"Firefox","title":"CI/CD Settings · CI/CD · Settings · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T11:24:57","end":"2026-12-14T11:25:18","app":"Microsoft Teams","title":"Nebiyat Sirak | Divid AB | albin.forsberg@divid.se | Microsoft Teams"}
+{"start":"2026-12-14T11:25:18","end":"2026-12-14T11:25:23","app":"Firefox","title":"kv-panasonic-aks - Microsoft Azure — Mozilla Firefox"}
+{"start":"2026-12-14T11:25:23","end":"2026-12-14T11:25:28","app":"Microsoft Teams","title":"Nebiyat Sirak | Divid AB | albin.forsberg@divid.se | Microsoft Teams"}
+{"start":"2026-12-14T11:25:28","end":"2026-12-14T11:25:33","app":"Microsoft Outlook","title":"Gitlab - Albin Forsberg - Outlook"}
+{"start":"2026-12-14T11:25:33","end":"2026-12-14T11:25:48","app":"Firefox","title":"kv-panasonic-aks - Microsoft Azure — Mozilla Firefox"}
+{"start":"2026-12-14T11:25:48","end":"2026-12-14T11:25:53","app":"Slack","title":"general (Channel) - Divid - Slack"}
+{"start":"2026-12-14T11:25:53","end":"2026-12-14T11:25:58","app":"Firefox","title":"kv-panasonic-aks - Microsoft Azure — Mozilla Firefox"}
+{"start":"2026-12-14T11:25:58","end":"2026-12-14T11:26:23","app":"Visual Studio Code","title":"index.ts (Working Tree) (index.ts) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T11:26:23","end":"2026-12-14T11:26:53","app":"Microsoft Teams","title":"Nebiyat Sirak | Divid AB | albin.forsberg@divid.se | Microsoft Teams"}
+{"start":"2026-12-14T11:26:53","end":"2026-12-14T11:26:58","app":"Firefox","title":"kv-panasonic-aks - Microsoft Azure — Mozilla Firefox"}
+{"start":"2026-12-14T11:26:58","end":"2026-12-14T11:27:58","app":"Firefox","title":"CI/CD Settings · CI/CD · Settings · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T11:27:58","end":"2026-12-14T11:28:43","app":"Firefox","title":"kv-panasonic-aks - Microsoft Azure — Mozilla Firefox"}
+{"start":"2026-12-14T11:28:43","end":"2026-12-14T11:28:48","app":"Firefox","title":"Start - Microsoft Azure — Mozilla Firefox"}
+{"start":"2026-12-14T11:28:48","end":"2026-12-14T11:29:53","app":"Firefox","title":"kv-panasonic-dev - Microsoft Azure — Mozilla Firefox"}
+{"start":"2026-12-14T11:29:53","end":"2026-12-14T11:32:13","app":"Claude","title":"Claude"}
+{"start":"2026-12-14T11:32:13","end":"2026-12-14T11:32:18","app":"Firefox","title":"kv-panasonic-dev - Microsoft Azure — Mozilla Firefox"}
+{"start":"2026-12-14T11:32:18","end":"2026-12-14T11:32:23","app":"Firefox","title":"EsClimateDataApiKey - Microsoft Azure — Mozilla Firefox"}
+{"start":"2026-12-14T11:32:23","end":"2026-12-14T11:32:33","app":"Firefox","title":"d8e2b45d0af14bb18f3385a510c2b65c - Microsoft Azure — Mozilla Firefox"}
+{"start":"2026-12-14T11:32:33","end":"2026-12-14T11:33:13","app":"Firefox","title":"CI/CD Settings · CI/CD · Settings · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T11:33:13","end":"2026-12-14T11:33:18","app":"Firefox","title":"panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T11:33:18","end":"2026-12-14T11:33:53","app":"Firefox","title":"Pipeline #218050 · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T11:33:53","end":"2026-12-14T11:34:23","app":"Firefox","title":"integration-tests: [aquarea] (#534383) · Jobs · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T11:34:23","end":"2026-12-14T11:34:38","app":"Firefox","title":"Pipeline #218050 · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T11:34:38","end":"2026-12-14T11:34:48","app":"Firefox","title":"integration-tests: [aquarea] (#534383) · Jobs · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T11:34:48","end":"2026-12-14T11:34:53","app":"Firefox","title":"Pipeline #218050 · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T11:34:53","end":"2026-12-14T11:35:13","app":"Firefox","title":"CI/CD Settings · CI/CD · Settings · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T11:35:13","end":"2026-12-14T11:35:18","app":"Firefox","title":"Pipeline #218050 · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T11:35:18","end":"2026-12-14T11:35:28","app":"Firefox","title":"integration-tests: [aquarea] (#534383) · Jobs · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T11:35:28","end":"2026-12-14T11:36:28","app":"Firefox","title":"Pipeline #218050 · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T11:36:28","end":"2026-12-14T11:36:38","app":"Firefox","title":"integration-tests: [aquarea] (#534387) · Jobs · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T11:36:38","end":"2026-12-14T11:36:43","app":"Firefox","title":"Pipeline #218050 · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T11:36:43","end":"2026-12-14T11:37:41","app":"Firefox","title":"panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T11:41:18","end":"2026-12-14T11:41:23","app":"Firefox","title":"panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T11:41:23","end":"2026-12-14T11:42:08","app":"Microsoft Excel","title":"aquarea-designer.xlsx - Excel"}
+{"start":"2026-12-14T11:42:08","end":"2026-12-14T11:42:23","app":"Claude","title":"Claude"}
+{"start":"2026-12-14T11:42:23","end":"2026-12-14T11:42:43","app":"Firefox","title":"Check anchor på Dx Pro Designer | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T11:42:43","end":"2026-12-14T11:43:38","app":"Claude","title":"Claude"}
+{"start":"2026-12-14T11:43:38","end":"2026-12-14T11:44:18","app":"Windows Terminal Host","title":"Ubuntu"}
+{"start":"2026-12-14T11:44:18","end":"2026-12-14T11:44:23","app":"Claude","title":"Claude"}
+{"start":"2026-12-14T11:44:23","end":"2026-12-14T11:44:28","app":"Firefox","title":"Mozilla Firefox"}
+{"start":"2026-12-14T11:44:28","end":"2026-12-14T11:45:53","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T11:45:53","end":"2026-12-14T11:45:58","app":"Claude","title":"Claude"}
+{"start":"2026-12-14T11:45:58","end":"2026-12-14T11:46:03","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T11:46:03","end":"2026-12-14T11:47:28","app":"Claude","title":"Claude"}
+{"start":"2026-12-14T11:47:28","end":"2026-12-14T11:47:43","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T11:47:43","end":"2026-12-14T11:47:48","app":"Firefox","title":"panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T11:47:48","end":"2026-12-14T11:47:53","app":"Firefox","title":"Branches · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T11:47:53","end":"2026-12-14T11:47:58","app":"Firefox","title":"unit-tests (#534172) · Jobs · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T11:47:58","end":"2026-12-14T11:48:03","app":"Firefox","title":"Pipeline #217894 · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T11:48:03","end":"2026-12-14T11:48:13","app":"Firefox","title":"integration-tests: [dxpro] (#534173) · Jobs · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T11:48:13","end":"2026-12-14T11:48:23","app":"Firefox","title":"Pipeline #217894 · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T11:48:23","end":"2026-12-14T11:48:27","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T11:51:44","end":"2026-12-14T11:52:39","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T11:52:39","end":"2026-12-14T11:52:54","app":"Visual Studio Code","title":"state.ts (Working Tree) (state.ts) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T11:52:54","end":"2026-12-14T11:54:04","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T11:54:04","end":"2026-12-14T11:54:14","app":"Microsoft Outlook","title":"Gitlab - Albin Forsberg - Outlook"}
+{"start":"2026-12-14T11:54:14","end":"2026-12-14T11:54:29","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T11:54:29","end":"2026-12-14T11:54:34","app":"Firefox","title":"Pipeline #217894 · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T11:54:34","end":"2026-12-14T11:56:39","app":"Firefox","title":"panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T11:56:39","end":"2026-12-14T11:56:44","app":"Visual Studio Code","title":"state.ts (Working Tree) (state.ts) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T11:56:44","end":"2026-12-14T11:56:49","app":"Visual Studio Code","title":"● state.ts (Working Tree) (state.ts) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T11:56:49","end":"2026-12-14T11:56:54","app":"Visual Studio Code","title":"state.ts (Working Tree) (state.ts) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T11:56:54","end":"2026-12-14T11:57:09","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T11:57:09","end":"2026-12-14T11:57:19","app":"Visual Studio Code","title":"state.ts (Working Tree) (state.ts) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T11:57:19","end":"2026-12-14T11:57:24","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T11:57:24","end":"2026-12-14T11:57:34","app":"Visual Studio Code","title":"state.ts (Working Tree) (state.ts) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T11:57:34","end":"2026-12-14T11:57:44","app":"Slack","title":"general (Channel) - Divid - Slack"}
+{"start":"2026-12-14T11:57:44","end":"2026-12-14T11:58:04","app":"Visual Studio Code","title":"state.ts (Working Tree) (state.ts) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T11:58:04","end":"2026-12-14T11:58:24","app":"Firefox","title":"Check anchor på Dx Pro Designer | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T11:58:24","end":"2026-12-14T12:00:39","app":"Claude","title":"Claude"}
+{"start":"2026-12-14T12:00:39","end":"2026-12-14T12:01:39","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T12:01:39","end":"2026-12-14T12:01:49","app":"Firefox","title":"Filöverföring"}
+{"start":"2026-12-14T12:01:49","end":"2026-12-14T12:02:34","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T12:02:34","end":"2026-12-14T12:02:44","app":"Claude","title":"Claude"}
+{"start":"2026-12-14T12:02:44","end":"2026-12-14T12:02:49","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T12:02:49","end":"2026-12-14T12:05:04","app":"Claude","title":"Claude"}
+{"start":"2026-12-14T12:05:04","end":"2026-12-14T12:10:04","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T12:10:04","end":"2026-12-14T12:11:29","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T12:11:29","end":"2026-12-14T12:11:34","app":"Margin","title":"timelog.jsonl — Margin"}
+{"start":"2026-12-14T12:11:34","end":"2026-12-14T12:11:39","app":"Utforskaren","title":""}
+{"start":"2026-12-14T12:11:39","end":"2026-12-14T12:11:40","app":"Microsoft Teams","title":"Chatt | Panasonic Standup | Divid AB | albin.forsberg@divid.se | Microsoft Teams"}
+{"start":"2026-12-14T13:00:40","end":"2026-12-14T13:00:45","app":"Microsoft Teams","title":"Chatt | Panasonic Standup | Divid AB | albin.forsberg@divid.se | Microsoft Teams"}
+{"start":"2026-12-14T13:00:45","end":"2026-12-14T13:01:00","app":"Visual Studio Code","title":"floor-plan-image.tsx (Working Tree) (floor-plan-image.tsx) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T13:01:00","end":"2026-12-14T13:01:05","app":"Visual Studio Code","title":"mounting-svg.tsx (Working Tree) (mounting-svg.tsx) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T13:01:05","end":"2026-12-14T13:01:10","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T13:01:10","end":"2026-12-14T13:01:15","app":"Firefox","title":"Sentry — Mozilla Firefox"}
+{"start":"2026-12-14T13:01:15","end":"2026-12-14T13:01:25","app":"Firefox","title":"Feed — panasonic-0s — Sentry — Mozilla Firefox"}
+{"start":"2026-12-14T13:01:25","end":"2026-12-14T13:01:30","app":"Margin","title":"timelog.jsonl — Margin"}
+{"start":"2026-12-14T13:01:30","end":"2026-12-14T13:01:35","app":"Firefox","title":"Mozilla Firefox"}
+{"start":"2026-12-14T13:01:35","end":"2026-12-14T13:03:35","app":"Firefox","title":"Feed — panasonic-0s — Sentry — Mozilla Firefox"}
+{"start":"2026-12-14T13:03:35","end":"2026-12-14T13:03:50","app":"Firefox","title":"Check anchor på Dx Pro Designer | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T13:03:50","end":"2026-12-14T13:04:10","app":"Firefox","title":"Aquarea — Mozilla Firefox"}
+{"start":"2026-12-14T13:04:10","end":"2026-12-14T13:05:10","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T13:05:10","end":"2026-12-14T13:05:25","app":"Margin","title":"timelog.jsonl — Margin"}
+{"start":"2026-12-14T13:05:25","end":"2026-12-14T13:05:30","app":"Margin","title":"Time — Margin"}
+{"start":"2026-12-14T13:05:30","end":"2026-12-14T13:05:35","app":"Utforskaren","title":""}
+{"start":"2026-12-14T13:05:35","end":"2026-12-14T13:05:50","app":"Margin","title":"Week report — Margin"}
+{"start":"2026-12-14T13:05:50","end":"2026-12-14T13:05:55","app":"Margin","title":"Time — Margin"}
+{"start":"2026-12-14T13:05:55","end":"2026-12-14T13:06:00","app":"Margin","title":"Day report — Margin"}
+{"start":"2026-12-14T13:06:00","end":"2026-12-14T13:06:05","app":"Margin","title":"timelog.jsonl — Margin"}
+{"start":"2026-12-14T13:06:05","end":"2026-12-14T13:06:20","app":"Margin","title":"• timelog.jsonl — Margin"}
+{"start":"2026-12-14T13:06:20","end":"2026-12-14T13:06:25","app":"Margin","title":"Time — Margin"}
+{"start":"2026-12-14T13:06:25","end":"2026-12-14T13:06:40","app":"Margin","title":"timelog.jsonl — Margin"}
+{"start":"2026-12-14T13:06:40","end":"2026-12-14T13:06:50","app":"Margin","title":"Week report — Margin"}
+{"start":"2026-12-14T13:06:50","end":"2026-12-14T13:07:00","app":"Margin","title":"timelog.jsonl — Margin"}
+{"start":"2026-12-14T13:07:00","end":"2026-12-14T13:07:05","app":"Margin","title":"Time — Margin"}
+{"start":"2026-12-14T13:07:05","end":"2026-12-14T13:07:35","app":"Margin","title":"Week report — Margin"}
+{"start":"2026-12-14T13:07:35","end":"2026-12-14T13:07:40","app":"Microsoft Outlook","title":"Gitlab - Albin Forsberg - Outlook"}
+{"start":"2026-12-14T13:07:40","end":"2026-12-14T13:08:35","app":"Margin","title":"Week report — Margin"}
+{"start":"2026-12-14T13:08:35","end":"2026-12-14T13:09:10","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T13:09:10","end":"2026-12-14T13:09:21","app":"Margin","title":"Week report — Margin"}
+{"start":"2026-12-14T13:09:21","end":"2026-12-14T13:09:26","app":"Firefox","title":"Mozilla Firefox"}
+{"start":"2026-12-14T13:09:26","end":"2026-12-14T13:09:31","app":"Firefox","title":"Filöverföring"}
+{"start":"2026-12-14T13:09:31","end":"2026-12-14T13:10:16","app":"Firefox","title":"Importera Excel - Tidrapport.Web — Mozilla Firefox"}
+{"start":"2026-12-14T13:10:16","end":"2026-12-14T13:10:31","app":"Firefox","title":"Tidsrapportering - Tidrapport.Web — Mozilla Firefox"}
+{"start":"2026-12-14T13:10:31","end":"2026-12-14T13:10:51","app":"Firefox","title":"Check anchor på Dx Pro Designer | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T13:10:51","end":"2026-12-14T13:11:16","app":"Firefox","title":"Dx Pro Designer | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T13:11:16","end":"2026-12-14T13:11:21","app":"Visual Studio Code","title":"mounting-svg.tsx (Working Tree) (mounting-svg.tsx) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T13:11:21","end":"2026-12-14T13:11:56","app":"Firefox","title":"Aquarea — Mozilla Firefox"}
+{"start":"2026-12-14T13:11:56","end":"2026-12-14T13:15:11","app":"Firefox","title":"Dx Pro Designer | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T13:15:11","end":"2026-12-14T13:15:21","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T13:15:21","end":"2026-12-14T13:15:46","app":"Firefox","title":"Feed — panasonic-0s — Sentry — Mozilla Firefox"}
+{"start":"2026-12-14T13:15:46","end":"2026-12-14T13:16:06","app":"Firefox","title":"ReferenceError: Cannot access '_' before initialization — panasonic-0s — dxpro — Mozilla Firefox"}
+{"start":"2026-12-14T13:16:06","end":"2026-12-14T13:17:26","app":"Claude","title":"Claude"}
+{"start":"2026-12-14T13:17:26","end":"2026-12-14T13:17:31","app":"Firefox","title":"Mozilla Firefox"}
+{"start":"2026-12-14T13:17:31","end":"2026-12-14T13:20:31","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T13:20:31","end":"2026-12-14T13:20:36","app":"Claude","title":"Claude"}
+{"start":"2026-12-14T13:20:36","end":"2026-12-14T13:21:31","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T13:21:31","end":"2026-12-14T13:21:36","app":"Windows Terminal Host","title":"Ubuntu"}
+{"start":"2026-12-14T13:21:36","end":"2026-12-14T13:22:51","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T13:22:51","end":"2026-12-14T13:23:26","app":"Claude","title":"Claude"}
+{"start":"2026-12-14T13:23:26","end":"2026-12-14T13:23:31","app":"Visual Studio Code","title":"mounting-svg.tsx (Working Tree) (mounting-svg.tsx) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T13:23:31","end":"2026-12-14T13:25:26","app":"Claude","title":"Claude"}
+{"start":"2026-12-14T13:25:26","end":"2026-12-14T13:25:31","app":"Google Chrome","title":"localhost - Google Chrome"}
+{"start":"2026-12-14T13:25:31","end":"2026-12-14T13:25:36","app":"Google Chrome","title":"Sign in to dxpro - Google Chrome"}
+{"start":"2026-12-14T13:25:36","end":"2026-12-14T13:25:41","app":"Google Chrome","title":"Panasonic PRO Club - Google Chrome"}
+{"start":"2026-12-14T13:25:41","end":"2026-12-14T13:25:46","app":"Google Chrome","title":"DX PRO Designer - Google Chrome"}
+{"start":"2026-12-14T13:25:46","end":"2026-12-14T13:26:46","app":"Claude","title":"Claude"}
+{"start":"2026-12-14T13:26:46","end":"2026-12-14T13:26:56","app":"Google Chrome","title":"DX PRO Designer - Google Chrome"}
+{"start":"2026-12-14T13:26:56","end":"2026-12-14T13:27:16","app":"Claude","title":"Claude"}
+{"start":"2026-12-14T13:27:16","end":"2026-12-14T13:28:36","app":"Google Chrome","title":"DX PRO Designer - Google Chrome"}
+{"start":"2026-12-14T13:28:36","end":"2026-12-14T13:28:51","app":"Claude","title":"Claude"}
+{"start":"2026-12-14T13:28:51","end":"2026-12-14T13:30:46","app":"Visual Studio Code","title":"mounting-svg.tsx (Working Tree) (mounting-svg.tsx) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T13:30:46","end":"2026-12-14T13:31:01","app":"Visual Studio Code","title":"state.ts (Working Tree) (state.ts) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T13:31:01","end":"2026-12-14T13:31:11","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T13:31:11","end":"2026-12-14T13:31:31","app":"Visual Studio Code","title":"state.ts (Working Tree) (state.ts) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T13:31:31","end":"2026-12-14T13:31:51","app":"Visual Studio Code","title":"mounting-container.tsx (Working Tree) (mounting-container.tsx) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T13:31:51","end":"2026-12-14T13:32:06","app":"Claude","title":"Claude"}
+{"start":"2026-12-14T13:32:06","end":"2026-12-14T13:32:26","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T13:32:26","end":"2026-12-14T13:32:46","app":"Claude","title":"Claude"}
+{"start":"2026-12-14T13:32:46","end":"2026-12-14T13:32:51","app":"Visual Studio Code","title":"mounting-container.tsx (Working Tree) (mounting-container.tsx) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T13:32:51","end":"2026-12-14T13:35:56","app":"Visual Studio Code","title":"vrf-components-render.tsx (Index) (vrf-components-render.tsx) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T13:35:56","end":"2026-12-14T13:36:01","app":"Firefox","title":"panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T13:36:01","end":"2026-12-14T13:36:06","app":"Firefox","title":"panasonic · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T13:36:06","end":"2026-12-14T13:36:16","app":"Firefox","title":"panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T13:36:16","end":"2026-12-14T13:36:56","app":"Firefox","title":"Albin Forsberg · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T13:36:56","end":"2026-12-14T13:37:01","app":"Firefox","title":"panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T13:37:01","end":"2026-12-14T13:37:21","app":"Firefox","title":"Nebiyat Sirak · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T13:37:21","end":"2026-12-14T13:37:31","app":"Firefox","title":"Commits · master · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T13:37:31","end":"2026-12-14T13:37:47","app":"Firefox","title":"Johan Kristiansson · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T13:37:47","end":"2026-12-14T13:39:02","app":"Firefox","title":"panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T13:39:02","end":"2026-12-14T13:39:07","app":"Microsoft Outlook","title":"Gitlab - Albin Forsberg - Outlook"}
+{"start":"2026-12-14T13:39:07","end":"2026-12-14T13:39:22","app":"Microsoft Outlook","title":"Inbox - Albin Forsberg - Outlook"}
+{"start":"2026-12-14T13:39:22","end":"2026-12-14T13:39:37","app":"Firefox","title":"Website Blocked by PDEU Email Security Solution — Mozilla Firefox"}
+{"start":"2026-12-14T13:39:37","end":"2026-12-14T13:39:57","app":"Microsoft Outlook","title":"Inbox - Albin Forsberg - Outlook"}
+{"start":"2026-12-14T13:39:57","end":"2026-12-14T13:40:02","app":"Firefox","title":"Website Blocked by PDEU Email Security Solution — Mozilla Firefox"}
+{"start":"2026-12-14T13:40:02","end":"2026-12-14T13:40:07","app":"Firefox","title":"kreo - Sök på Google — Mozilla Firefox"}
+{"start":"2026-12-14T13:40:07","end":"2026-12-14T13:40:17","app":"Firefox","title":"kreo.net - Sök på Google — Mozilla Firefox"}
+{"start":"2026-12-14T13:40:17","end":"2026-12-14T13:40:37","app":"Firefox","title":"AI Takeoff and Estimating Software for Construction — Kreo Software — Mozilla Firefox"}
+{"start":"2026-12-14T13:40:37","end":"2026-12-14T13:40:47","app":"Firefox","title":"Not Found — Mozilla Firefox"}
+{"start":"2026-12-14T13:40:47","end":"2026-12-14T13:43:12","app":"Firefox","title":"Auto Measure API for Quantity Takeoff & Data Extraction — Kreo Software — Mozilla Firefox"}
+{"start":"2026-12-14T13:43:12","end":"2026-12-14T13:43:47","app":"Microsoft Outlook","title":"Inbox - Albin Forsberg - Outlook"}
+{"start":"2026-12-14T13:43:47","end":"2026-12-14T13:43:52","app":"Visual Studio Code","title":"vrf-components-render.tsx (Index) (vrf-components-render.tsx) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T13:43:52","end":"2026-12-14T13:44:07","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T13:44:07","end":"2026-12-14T13:44:12","app":"Firefox","title":"Mozilla Firefox"}
+{"start":"2026-12-14T13:44:12","end":"2026-12-14T13:44:37","app":"Firefox","title":"Kalender — Mozilla Firefox"}
+{"start":"2026-12-14T13:44:37","end":"2026-12-14T13:44:52","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T13:44:52","end":"2026-12-14T13:45:12","app":"Visual Studio Code","title":"vrf-components-render.tsx (Index) (vrf-components-render.tsx) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T13:45:12","end":"2026-12-14T13:45:17","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T13:45:17","end":"2026-12-14T13:45:32","app":"Visual Studio Code","title":"vrf-components-render.tsx (Index) (vrf-components-render.tsx) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T13:45:32","end":"2026-12-14T13:46:07","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T13:46:07","end":"2026-12-14T13:46:12","app":"Visual Studio Code","title":"vrf-components-render.tsx (Index) (vrf-components-render.tsx) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T13:46:12","end":"2026-12-14T13:46:44","app":"Claude","title":"Claude"}
+{"start":"2026-12-14T13:50:07","end":"2026-12-14T13:50:12","app":"Claude","title":"Claude"}
+{"start":"2026-12-14T13:50:12","end":"2026-12-14T13:50:57","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T13:50:57","end":"2026-12-14T13:51:17","app":"Visual Studio Code","title":"statusbar.tsx (Working Tree) (statusbar.tsx) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T13:51:17","end":"2026-12-14T13:52:32","app":"Claude","title":"Claude"}
+{"start":"2026-12-14T13:52:32","end":"2026-12-14T13:53:02","app":"Microsoft Outlook","title":"Inbox - Albin Forsberg - Outlook"}
+{"start":"2026-12-14T13:53:02","end":"2026-12-14T13:53:22","app":"Claude","title":"Claude"}
+{"start":"2026-12-14T13:53:22","end":"2026-12-14T13:54:02","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T13:54:02","end":"2026-12-14T13:54:07","app":"Visual Studio Code","title":"statusbar.tsx (Working Tree) (statusbar.tsx) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T13:54:07","end":"2026-12-14T13:54:32","app":"Visual Studio Code","title":"mantine-theme.tsx (Working Tree) (mantine-theme.tsx) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T13:54:32","end":"2026-12-14T13:54:47","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T13:54:47","end":"2026-12-14T13:56:47","app":"Claude","title":"Claude"}
+{"start":"2026-12-14T13:56:47","end":"2026-12-14T13:57:02","app":"Microsoft Outlook","title":"Inbox - Albin Forsberg - Outlook"}
+{"start":"2026-12-14T13:57:02","end":"2026-12-14T13:57:52","app":"Firefox","title":"Auto Measure | Kreo Software — Mozilla Firefox"}
+{"start":"2026-12-14T13:57:52","end":"2026-12-14T13:58:27","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T13:58:27","end":"2026-12-14T14:00:17","app":"Claude","title":"Claude"}
+{"start":"2026-12-14T14:00:17","end":"2026-12-14T14:00:42","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T14:00:42","end":"2026-12-14T14:00:47","app":"ShareX","title":"ShareX - Region capture"}
+{"start":"2026-12-14T14:00:47","end":"2026-12-14T14:03:42","app":"Claude","title":"Claude"}
+{"start":"2026-12-14T14:03:42","end":"2026-12-14T14:03:47","app":"Visual Studio Code","title":"mantine-theme.tsx (Working Tree) (mantine-theme.tsx) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T14:03:47","end":"2026-12-14T14:05:22","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T14:05:22","end":"2026-12-14T14:05:32","app":"Visual Studio Code","title":"state.ts (Working Tree) (state.ts) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T14:05:32","end":"2026-12-14T14:05:37","app":"Firefox","title":"Promaster — Mozilla Firefox"}
+{"start":"2026-12-14T14:05:37","end":"2026-12-14T14:05:42","app":"Firefox","title":"Sign in to promaster — Mozilla Firefox"}
+{"start":"2026-12-14T14:05:42","end":"2026-12-14T14:05:47","app":"Firefox","title":"No Product Selected — Mozilla Firefox"}
+{"start":"2026-12-14T14:05:47","end":"2026-12-14T14:05:53","app":"Firefox","title":"Activity — Mozilla Firefox"}
+{"start":"2026-12-14T14:05:53","end":"2026-12-14T14:05:58","app":"Firefox","title":"Validation — Mozilla Firefox"}
+{"start":"2026-12-14T14:05:58","end":"2026-12-14T14:06:08","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T14:06:08","end":"2026-12-14T14:06:28","app":"Firefox","title":"Validation — Mozilla Firefox"}
+{"start":"2026-12-14T14:06:28","end":"2026-12-14T14:06:33","app":"Firefox","title":"Root-config_query — Mozilla Firefox"}
+{"start":"2026-12-14T14:06:33","end":"2026-12-14T14:06:43","app":"Firefox","title":"Root-Texts — Mozilla Firefox"}
+{"start":"2026-12-14T14:06:43","end":"2026-12-14T14:07:03","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T14:07:03","end":"2026-12-14T14:07:33","app":"Firefox","title":"Filöverföring"}
+{"start":"2026-12-14T14:07:33","end":"2026-12-14T14:07:38","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T14:07:38","end":"2026-12-14T14:08:03","app":"Firefox","title":"Filöverföring"}
+{"start":"2026-12-14T14:08:03","end":"2026-12-14T14:08:18","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T14:08:18","end":"2026-12-14T14:08:23","app":"Windows Terminal Host","title":"Ubuntu"}
+{"start":"2026-12-14T14:08:23","end":"2026-12-14T14:08:33","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T14:08:33","end":"2026-12-14T14:09:38","app":"Claude","title":"Claude"}
+{"start":"2026-12-14T14:09:38","end":"2026-12-14T14:10:08","app":"Firefox","title":"Kalender — Mozilla Firefox"}
+{"start":"2026-12-14T14:10:08","end":"2026-12-14T14:10:28","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T14:10:28","end":"2026-12-14T14:10:38","app":"Firefox","title":"Filöverföring"}
+{"start":"2026-12-14T14:10:38","end":"2026-12-14T14:10:48","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T14:10:48","end":"2026-12-14T14:10:53","app":"Microsoft Edge","title":"floor-plan-1.pdf - Arbete – Microsoft​ Edge"}
+{"start":"2026-12-14T14:10:53","end":"2026-12-14T14:10:58","app":"Utforskaren","title":"Hämtade filer – Utforskaren"}
+{"start":"2026-12-14T14:10:58","end":"2026-12-14T14:11:08","app":"Windows Terminal Host","title":"Ubuntu"}
+{"start":"2026-12-14T14:11:08","end":"2026-12-14T14:11:53","app":"Claude","title":"Claude"}
+{"start":"2026-12-14T14:11:53","end":"2026-12-14T14:14:48","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T14:14:48","end":"2026-12-14T14:14:53","app":"Firefox","title":"Filöverföring"}
+{"start":"2026-12-14T14:14:53","end":"2026-12-14T14:16:08","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T14:16:08","end":"2026-12-14T14:16:48","app":"Claude","title":"Claude"}
+{"start":"2026-12-14T14:16:48","end":"2026-12-14T14:17:08","app":"Visual Studio Code","title":"pdf-to-png.ts (Working Tree) (pdf-to-png.ts) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T14:17:08","end":"2026-12-14T14:17:13","app":"Windows Terminal Host","title":"Ubuntu"}
+{"start":"2026-12-14T14:17:13","end":"2026-12-14T14:17:28","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T14:17:28","end":"2026-12-14T14:17:38","app":"Firefox","title":"Filöverföring"}
+{"start":"2026-12-14T14:17:38","end":"2026-12-14T14:19:08","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T14:19:08","end":"2026-12-14T14:22:53","app":"Claude","title":"Claude"}
+{"start":"2026-12-14T14:22:53","end":"2026-12-14T14:23:03","app":"Windows Terminal Host","title":"Ubuntu"}
+{"start":"2026-12-14T14:23:03","end":"2026-12-14T14:25:23","app":"Claude","title":"Claude"}
+{"start":"2026-12-14T14:25:23","end":"2026-12-14T14:26:13","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T14:26:13","end":"2026-12-14T14:26:33","app":"Claude","title":"Claude"}
+{"start":"2026-12-14T14:26:33","end":"2026-12-14T14:27:33","app":"Visual Studio Code","title":"pdf-to-png.ts (Index) (pdf-to-png.ts) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T14:27:33","end":"2026-12-14T14:28:43","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T14:28:43","end":"2026-12-14T14:29:08","app":"Claude","title":"Claude"}
+{"start":"2026-12-14T14:29:08","end":"2026-12-14T14:34:09","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T14:34:09","end":"2026-12-14T14:34:49","app":"Visual Studio Code","title":"pdf-to-png.ts (Index) (pdf-to-png.ts) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T14:34:49","end":"2026-12-14T14:34:59","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T14:34:59","end":"2026-12-14T14:35:04","app":"Firefox","title":"panasonic · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T14:35:04","end":"2026-12-14T14:35:09","app":"Firefox","title":"Validation — Mozilla Firefox"}
+{"start":"2026-12-14T14:35:09","end":"2026-12-14T14:35:14","app":"Firefox","title":"Panasonic | Tavlor | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T14:35:14","end":"2026-12-14T14:35:24","app":"Firefox","title":"Auto Measure | Kreo Software — Mozilla Firefox"}
+{"start":"2026-12-14T14:35:24","end":"2026-12-14T14:35:39","app":"Firefox","title":"Dx Pro Designer | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T14:35:39","end":"2026-12-14T14:35:54","app":"Firefox","title":"Aquarea — Mozilla Firefox"}
+{"start":"2026-12-14T14:35:54","end":"2026-12-14T14:36:11","app":"Firefox","title":"Dx Pro Designer | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T14:41:09","end":"2026-12-14T14:41:14","app":"Firefox","title":"Panasonic | Tavlor | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T14:41:14","end":"2026-12-14T14:41:29","app":"Visual Studio Code","title":"pdf-to-png.ts (Index) (pdf-to-png.ts) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T14:41:29","end":"2026-12-14T14:41:44","app":"Visual Studio Code","title":"state.ts (Working Tree) (state.ts) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T14:41:44","end":"2026-12-14T14:41:54","app":"Visual Studio Code","title":"statusbar.tsx (Working Tree) (statusbar.tsx) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T14:41:54","end":"2026-12-14T14:42:19","app":"Visual Studio Code","title":"mounting-container.tsx (Working Tree) (mounting-container.tsx) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T14:42:19","end":"2026-12-14T14:42:24","app":"Visual Studio Code","title":"mantine-theme.tsx (Working Tree) (mantine-theme.tsx) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T14:42:24","end":"2026-12-14T14:42:29","app":"Visual Studio Code","title":"select.module.css (Working Tree) (select.module.css) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T14:42:29","end":"2026-12-14T14:42:44","app":"Visual Studio Code","title":"floor-plan-image.tsx (Working Tree) (floor-plan-image.tsx) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T14:42:44","end":"2026-12-14T14:43:04","app":"Visual Studio Code","title":"texts.ts (Working Tree) (texts.ts) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T14:43:04","end":"2026-12-14T14:43:09","app":"Utforskaren","title":"Hämtade filer – Utforskaren"}
+{"start":"2026-12-14T14:43:09","end":"2026-12-14T14:43:14","app":"Utforskaren","title":"Skrivbord – Utforskaren"}
+{"start":"2026-12-14T14:43:14","end":"2026-12-14T14:43:49","app":"Utforskaren","title":"Egenskaper för aquarea-designer.xlsx"}
+{"start":"2026-12-14T14:43:49","end":"2026-12-14T14:43:54","app":"Utforskaren","title":"Ta bort egenskaper"}
+{"start":"2026-12-14T14:43:54","end":"2026-12-14T14:44:04","app":"Utforskaren","title":"Egenskaper för aquarea-designer.xlsx"}
+{"start":"2026-12-14T14:44:04","end":"2026-12-14T14:44:14","app":"Firefox","title":"Mozilla Firefox"}
+{"start":"2026-12-14T14:44:14","end":"2026-12-14T14:44:19","app":"Firefox","title":"how to change autoor of excel file - Sök på Google — Mozilla Firefox"}
+{"start":"2026-12-14T14:44:19","end":"2026-12-14T14:44:24","app":"Utforskaren","title":"Egenskaper för aquarea-designer.xlsx"}
+{"start":"2026-12-14T14:44:24","end":"2026-12-14T14:44:44","app":"Microsoft Excel","title":"aquarea-designer.xlsx - Excel"}
+{"start":"2026-12-14T14:44:44","end":"2026-12-14T14:44:59","app":"Microsoft Excel","title":"Adressbok: Global adresslista"}
+{"start":"2026-12-14T14:44:59","end":"2026-12-14T14:45:19","app":"Microsoft Excel","title":"aquarea-designer.xlsx - Excel"}
+{"start":"2026-12-14T14:45:19","end":"2026-12-14T14:45:34","app":"Utforskaren","title":"Egenskaper för aquarea-designer.xlsx"}
+{"start":"2026-12-14T14:45:34","end":"2026-12-14T14:46:04","app":"Microsoft Excel","title":"aquarea-designer.xlsx - Excel"}
+{"start":"2026-12-14T14:46:04","end":"2026-12-14T14:46:19","app":"Firefox","title":"how to change autoor of excel file - Sök på Google — Mozilla Firefox"}
+{"start":"2026-12-14T14:46:19","end":"2026-12-14T14:46:24","app":"Visual Studio Code","title":"texts.ts (Working Tree) (texts.ts) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T14:46:24","end":"2026-12-14T14:46:34","app":"Firefox","title":"Aquarea — Mozilla Firefox"}
+{"start":"2026-12-14T14:46:34","end":"2026-12-14T14:46:39","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T14:46:39","end":"2026-12-14T14:46:44","app":"Visual Studio Code","title":"mounting-svg.tsx (Working Tree) (mounting-svg.tsx) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T14:46:44","end":"2026-12-14T14:46:49","app":"Visual Studio Code","title":"mounting-guide-lines.tsx (Working Tree) (mounting-guide-lines.tsx) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T14:46:49","end":"2026-12-14T14:46:50","app":"Visual Studio Code","title":"floor-plan-image.tsx (Working Tree) (floor-plan-image.tsx) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T14:51:34","end":"2026-12-14T14:52:34","app":"Microsoft Outlook","title":"Inbox - Albin Forsberg - Outlook"}
+{"start":"2026-12-14T14:52:34","end":"2026-12-14T14:52:59","app":"Firefox","title":"synapsyx · Applied AI systems, strategy, and AI literacy — Mozilla Firefox"}
+{"start":"2026-12-14T14:52:59","end":"2026-12-14T14:53:09","app":"Microsoft Outlook","title":"Inbox - Albin Forsberg - Outlook"}
+{"start":"2026-12-14T14:53:09","end":"2026-12-14T14:53:24","app":"Firefox","title":"synapsyx · Applied AI systems, strategy, and AI literacy — Mozilla Firefox"}
+{"start":"2026-12-14T14:53:24","end":"2026-12-14T14:53:29","app":"Firefox","title":"Aquarea — Mozilla Firefox"}
+{"start":"2026-12-14T14:53:29","end":"2026-12-14T14:53:34","app":"Firefox","title":"d8e2b45d0af14bb18f3385a510c2b65c - Microsoft Azure — Mozilla Firefox"}
+{"start":"2026-12-14T14:53:34","end":"2026-12-14T14:53:39","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T14:53:39","end":"2026-12-14T14:54:14","app":"Firefox","title":"Panasonic | Tavlor | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T14:54:14","end":"2026-12-14T14:54:19","app":"Firefox","title":"Aquarea — Mozilla Firefox"}
+{"start":"2026-12-14T14:54:19","end":"2026-12-14T14:54:24","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T14:54:24","end":"2026-12-14T14:54:29","app":"Firefox","title":"Trello — Mozilla Firefox"}
+{"start":"2026-12-14T14:54:29","end":"2026-12-14T14:54:34","app":"Firefox","title":"Dx Pro Designer | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T14:54:34","end":"2026-12-14T14:54:49","app":"Firefox","title":"Copy layout only på Dx Pro Designer | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T14:54:49","end":"2026-12-14T14:55:04","app":"Firefox","title":"Dx Pro Designer | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T14:55:04","end":"2026-12-14T14:55:09","app":"Firefox","title":"Move units like in vent PRO på Dx Pro Designer | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T14:55:09","end":"2026-12-14T14:55:39","app":"Firefox","title":"Dx Pro Designer | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T14:55:39","end":"2026-12-14T14:55:44","app":"Firefox","title":"Floor/Room editor på Dx Pro Designer | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T14:55:44","end":"2026-12-14T14:55:49","app":"Firefox","title":"Layer removal in upload på Dx Pro Designer | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T14:55:49","end":"2026-12-14T14:56:49","app":"Firefox","title":"Dx Pro Designer | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T14:56:49","end":"2026-12-14T14:57:04","app":"Firefox","title":"Calculation for Seasonal result with connection to climate data service på Dx Pro Designer | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T14:57:04","end":"2026-12-14T14:57:09","app":"Firefox","title":"Dx Pro Designer | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T14:57:09","end":"2026-12-14T14:57:14","app":"Firefox","title":"Calculation for Seasonal result with connection to climate data service på Dx Pro Designer | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T14:57:14","end":"2026-12-14T14:57:19","app":"Firefox","title":"Dx Pro Designer | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T14:57:19","end":"2026-12-14T14:57:34","app":"Firefox","title":"Grey background in Mounting på Dx Pro Designer | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T14:57:34","end":"2026-12-14T14:57:39","app":"Firefox","title":"Optional wiring på Dx Pro Designer | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T14:57:39","end":"2026-12-14T14:57:44","app":"Firefox","title":"Dx Pro Designer | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T14:57:44","end":"2026-12-14T14:57:54","app":"Firefox","title":"Ckeck if accessories are added already automatically på Dx Pro Designer | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T14:57:54","end":"2026-12-14T14:57:59","app":"Firefox","title":"Dx Pro Designer | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T14:57:59","end":"2026-12-14T14:58:09","app":"Firefox","title":"Possibility to keep pipelength when changing configuration in paci. e.g twin to other twin configuration. på Dx Pro Designer | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T14:58:09","end":"2026-12-14T14:59:54","app":"Firefox","title":"Dx Pro Designer | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T14:59:54","end":"2026-12-14T15:00:14","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T15:00:14","end":"2026-12-14T15:00:24","app":"Firefox","title":"New project-5.pdf — Mozilla Firefox"}
+{"start":"2026-12-14T15:00:24","end":"2026-12-14T15:00:29","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T15:00:29","end":"2026-12-14T15:00:39","app":"Firefox","title":"New project-6.pdf — Mozilla Firefox"}
+{"start":"2026-12-14T15:00:39","end":"2026-12-14T15:02:04","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T15:02:04","end":"2026-12-14T15:02:09","app":"Microsoft Teams","title":"Chatt | Panasonic Standup | Divid AB | albin.forsberg@divid.se | Microsoft Teams"}
+{"start":"2026-12-14T15:02:09","end":"2026-12-14T15:04:45","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T15:04:45","end":"2026-12-14T15:04:55","app":"Microsoft Outlook","title":"Inbox - Albin Forsberg - Outlook"}
+{"start":"2026-12-14T15:04:55","end":"2026-12-14T15:06:20","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T15:11:05","end":"2026-12-14T15:11:20","app":"Microsoft Outlook","title":"Inbox - Albin Forsberg - Outlook"}
+{"start":"2026-12-14T15:11:20","end":"2026-12-14T15:11:40","app":"Visual Studio Code","title":"floor-plan-image.tsx (Working Tree) (floor-plan-image.tsx) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T15:11:40","end":"2026-12-14T15:11:50","app":"Microsoft Teams","title":"Chatt | Panasonic Standup | Divid AB | albin.forsberg@divid.se | Microsoft Teams"}
+{"start":"2026-12-14T15:11:50","end":"2026-12-14T15:11:55","app":"Firefox","title":"Dx Pro Designer | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T15:11:55","end":"2026-12-14T15:12:00","app":"Firefox","title":"Trello — Mozilla Firefox"}
+{"start":"2026-12-14T15:12:00","end":"2026-12-14T15:13:05","app":"Firefox","title":"Dx Pro Designer | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T15:13:05","end":"2026-12-14T15:13:10","app":"Firefox","title":"Mozilla Firefox"}
+{"start":"2026-12-14T15:13:10","end":"2026-12-14T15:13:15","app":"Firefox","title":"Systemair Academy — Mozilla Firefox"}
+{"start":"2026-12-14T15:13:15","end":"2026-12-14T15:13:20","app":"Firefox","title":"Sign in - Systemair Academy — Mozilla Firefox"}
+{"start":"2026-12-14T15:13:20","end":"2026-12-14T15:13:25","app":"Firefox","title":"Systemair Academy — Mozilla Firefox"}
+{"start":"2026-12-14T15:13:25","end":"2026-12-14T15:13:50","app":"Firefox","title":"Systemair Academy | Employee view - Systemair Academy — Mozilla Firefox"}
+{"start":"2026-12-14T15:13:50","end":"2026-12-14T15:13:55","app":"Visual Studio Code","title":"floor-plan-image.tsx (Working Tree) (floor-plan-image.tsx) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T15:13:55","end":"2026-12-14T15:18:55","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T15:23:10","end":"2026-12-14T15:23:20","app":"Microsoft Teams","title":"Chatt | Panasonic Standup | Divid AB | albin.forsberg@divid.se | Microsoft Teams"}
+{"start":"2026-12-14T15:23:20","end":"2026-12-14T15:24:25","app":"Firefox","title":"Aquarea — Mozilla Firefox"}
+{"start":"2026-12-14T15:24:25","end":"2026-12-14T15:24:30","app":"Firefox","title":"panasonic · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T15:24:30","end":"2026-12-14T15:24:35","app":"Firefox","title":"Feed — panasonic-0s — Sentry — Mozilla Firefox"}
+{"start":"2026-12-14T15:24:35","end":"2026-12-14T15:24:50","app":"Firefox","title":"TimeoutError: timeout — panasonic-0s — dxpro — Mozilla Firefox"}
+{"start":"2026-12-14T15:24:50","end":"2026-12-14T15:24:55","app":"Firefox","title":"Feed — panasonic-0s — Sentry — Mozilla Firefox"}
+{"start":"2026-12-14T15:24:55","end":"2026-12-14T15:25:55","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T15:25:55","end":"2026-12-14T15:26:05","app":"Firefox","title":"Dx Pro Designer | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T15:26:05","end":"2026-12-14T15:26:15","app":"Microsoft Excel","title":"aquarea-designer.xlsx - Excel"}
+{"start":"2026-12-14T15:26:15","end":"2026-12-14T15:26:20","app":"Firefox","title":"Calculation for Seasonal result with connection to climate data service på Dx Pro Designer | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T15:26:20","end":"2026-12-14T15:30:55","app":"Microsoft Excel","title":"aquarea-designer.xlsx - Excel"}
+{"start":"2026-12-14T15:30:55","end":"2026-12-14T15:31:00","app":"Firefox","title":"Tag projects på Dx Pro Designer | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T15:31:00","end":"2026-12-14T15:31:05","app":"Firefox","title":"Dx Pro Designer | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T15:31:05","end":"2026-12-14T15:31:10","app":"Firefox","title":"Refrigerant pipe trough room without iU på Dx Pro Designer | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T15:31:10","end":"2026-12-14T15:31:15","app":"Firefox","title":"Dx Pro Designer | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T15:31:15","end":"2026-12-14T15:32:25","app":"Microsoft Excel","title":"aquarea-designer.xlsx - Excel"}
+{"start":"2026-12-14T15:32:25","end":"2026-12-14T15:32:30","app":"Firefox","title":"Dx Pro Designer | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T15:32:30","end":"2026-12-14T15:35:56","app":"Visual Studio Code","title":"floor-plan-image.tsx (Working Tree) (floor-plan-image.tsx) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T15:35:56","end":"2026-12-14T15:36:06","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T15:36:06","end":"2026-12-14T15:37:23","app":"Visual Studio Code","title":"floor-plan-image.tsx (Working Tree) (floor-plan-image.tsx) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T15:41:11","end":"2026-12-14T15:41:16","app":"Windows Terminal Host","title":"Ubuntu"}
+{"start":"2026-12-14T15:41:16","end":"2026-12-14T15:41:21","app":"Microsoft Teams","title":"Chatt | Panasonic Standup | Divid AB | albin.forsberg@divid.se | Microsoft Teams"}
+{"start":"2026-12-14T15:41:21","end":"2026-12-14T15:41:26","app":"Windows Terminal Host","title":"Ubuntu"}
+{"start":"2026-12-14T15:41:26","end":"2026-12-14T15:41:31","app":"Firefox","title":"Kalender — Mozilla Firefox"}
+{"start":"2026-12-14T15:41:31","end":"2026-12-14T15:41:56","app":"Firefox","title":"Index - Tidrapport.Web — Mozilla Firefox"}
+{"start":"2026-12-14T15:41:56","end":"2026-12-14T15:42:11","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T15:42:11","end":"2026-12-14T15:42:36","app":"Windows Terminal Host","title":"Ubuntu"}
+{"start":"2026-12-14T15:42:36","end":"2026-12-14T15:43:16","app":"Visual Studio Code","title":"floor-plan-image.tsx (Working Tree) (floor-plan-image.tsx) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T15:43:16","end":"2026-12-14T15:43:21","app":"Windows Terminal Host","title":"Ubuntu"}
+{"start":"2026-12-14T15:43:21","end":"2026-12-14T15:43:51","app":"Visual Studio Code","title":"floor-plan-image.tsx (Working Tree) (floor-plan-image.tsx) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T15:43:51","end":"2026-12-14T15:45:01","app":"Claude","title":"Claude"}
+{"start":"2026-12-14T15:45:01","end":"2026-12-14T15:45:11","app":"Visual Studio Code","title":"floor-plan-image.tsx (Working Tree) (floor-plan-image.tsx) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T15:45:11","end":"2026-12-14T15:45:16","app":"Firefox","title":"Dx Pro Designer | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T15:45:16","end":"2026-12-14T15:45:26","app":"Firefox","title":"Panasonic | Tavlor | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T15:45:26","end":"2026-12-14T15:45:46","app":"Firefox","title":"Aquarea — Mozilla Firefox"}
+{"start":"2026-12-14T15:45:46","end":"2026-12-14T15:46:11","app":"Claude","title":"Claude"}
+{"start":"2026-12-14T15:46:11","end":"2026-12-14T15:46:16","app":"Visual Studio Code","title":"floor-plan-image.tsx (Working Tree) (floor-plan-image.tsx) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T15:46:16","end":"2026-12-14T15:46:21","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T15:46:21","end":"2026-12-14T15:46:41","app":"Windows Terminal Host","title":"Ubuntu"}
+{"start":"2026-12-14T15:46:41","end":"2026-12-14T15:46:46","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T15:46:46","end":"2026-12-14T15:46:51","app":"Microsoft Outlook","title":"Inbox - Albin Forsberg - Outlook"}
+{"start":"2026-12-14T15:46:51","end":"2026-12-14T15:46:56","app":"Firefox","title":"panasonic · GitLab — Mozilla Firefox"}
+{"start":"2026-12-14T15:46:56","end":"2026-12-14T15:47:01","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T15:47:01","end":"2026-12-14T15:47:16","app":"Claude","title":"Claude"}
+{"start":"2026-12-14T15:47:16","end":"2026-12-14T15:48:01","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T15:48:01","end":"2026-12-14T15:48:06","app":"Claude","title":"Claude"}
+{"start":"2026-12-14T15:48:06","end":"2026-12-14T15:48:41","app":"Spotify\u00008\u0018\u0001FileV","title":"Roxette - Salvation"}
+{"start":"2026-12-14T15:48:41","end":"2026-12-14T15:49:11","app":"Spotify\u00008\u0018\u0001FileV","title":"Kate Bush - Running Up That Hill (A Deal With God)"}
+{"start":"2026-12-14T15:49:11","end":"2026-12-14T15:50:01","app":"Firefox","title":"Feed — panasonic-0s — Sentry — Mozilla Firefox"}
+{"start":"2026-12-14T15:50:01","end":"2026-12-14T15:51:51","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T15:51:51","end":"2026-12-14T15:52:11","app":"Firefox","title":"Panasonic | Tavlor | Trello — Mozilla Firefox"}
+{"start":"2026-12-14T15:52:11","end":"2026-12-14T15:52:16","app":"Firefox","title":"Auto Measure API for Quantity Takeoff & Data Extraction — Kreo Software — Mozilla Firefox"}
+{"start":"2026-12-14T15:52:16","end":"2026-12-14T15:56:01","app":"Firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-14T15:56:01","end":"2026-12-14T15:56:16","app":"Visual Studio Code","title":"state.ts (Working Tree) (state.ts) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T15:56:16","end":"2026-12-14T15:56:21","app":"Visual Studio Code","title":"statusbar.tsx (Working Tree) (statusbar.tsx) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T15:56:21","end":"2026-12-14T15:56:26","app":"Visual Studio Code","title":"mounting-container.tsx (Working Tree) (mounting-container.tsx) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T15:56:26","end":"2026-12-14T15:56:31","app":"Visual Studio Code","title":"mantine-theme.tsx (Working Tree) (mantine-theme.tsx) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T15:56:31","end":"2026-12-14T15:56:36","app":"Visual Studio Code","title":"floor-plan-image.tsx (Working Tree) (floor-plan-image.tsx) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T15:56:36","end":"2026-12-14T15:56:41","app":"Visual Studio Code","title":"mounting-guide-lines.tsx (Working Tree) (mounting-guide-lines.tsx) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T15:56:41","end":"2026-12-14T15:56:46","app":"Visual Studio Code","title":"mounting-svg.tsx (Working Tree) (mounting-svg.tsx) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
+{"start":"2026-12-14T15:56:46","end":"2026-12-14T15:57:16","app":"Visual Studio Code","title":"texts.ts (Working Tree) (texts.ts) - dxpro-designer-2 [WSL: Ubuntu] - Visual Studio Code"}
