@@ -1912,3 +1912,5 @@
 {"ev":"break","t":"2026-12-14T12:11:28"}
 {"ev":"in","t":"2026-12-14T13:01:26","project":"dxpro"}
 {"ev":"out","t":"2026-12-14T15:57:20","note":"Anchor improvements"}
+{"ev":"in","t":"2026-12-14T15:57:21","project":"utbildning"}
+{"ev":"out","t":"2026-12-14T16:24:37","note":"Email security"}
