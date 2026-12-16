@@ -1925,5 +1925,6 @@
 {"ev":"in","t":"2026-12-15T13:07:14","project":"aquarea"}
 {"ev":"out","t":"2026-12-15T14:07:36","note":"Calc checks for different locations"}
 {"ev":"in","t":"2026-12-15T14:07:36","project":"dxpro"}
-{"ev":"break","t":"2026-12-15T16:07:11"}{"ev":"in","t":"2026-12-16T07:41:51","project":"dxpro"}
-{"ev":"out","t":"2026-12-16T07:42:17","note":"Scaling action"}
+{"ev":"out","t":"2026-12-15T16:31:17","note":"Scaling action"}
+{"ev":"in","t":"2026-12-16T07:45:40","project":"dxpro"}
+{"ev":"out","t":"2026-12-16T09:00:27","note":"Scaling action"}
