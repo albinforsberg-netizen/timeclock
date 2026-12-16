@@ -1932,3 +1932,5 @@
 {"ev":"out","t":"2026-12-16T09:30:49","note":"dxpro weekly"}
 {"ev":"in","t":"2026-12-16T09:30:49","project":"dxpro"}
 {"ev":"out","t":"2026-12-16T10:38:55","note":"Scaling action"}
+{"ev":"in","t":"2026-12-16T10:38:55","project":"refpro"}
+{"ev":"out","t":"2026-12-16T11:07:04","note":"Legacy products"}
