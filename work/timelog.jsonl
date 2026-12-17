@@ -1942,3 +1942,5 @@
 {"ev":"out","t":"2026-12-17T08:57:39","note":"Equipmentlist dxf export"}
 {"ev":"in","t":"2026-12-17T08:57:40","project":"dxpro"}
 {"ev":"out","t":"2026-12-17T09:54:23","note":"Include hr box etc in empty room validation"}
+{"ev":"in","t":"2026-12-17T09:54:24","project":"dxpro"}
+{"ev":"out","t":"2026-12-17T10:39:36","note":"mtp fix"}
