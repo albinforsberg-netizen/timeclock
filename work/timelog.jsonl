@@ -1952,3 +1952,7 @@
 {"ev":"out","t":"2026-12-17T16:20:38","note":"Move grid units to pm table"}
 {"ev":"in","t":"2026-12-18T08:28:37","project":"refpro","task":"Move grid units to pm table"}
 {"ev":"out","t":"2026-12-18T09:24:55","note":"Move grid units to pm table"}
+{"ev":"in","t":"2026-12-18T09:24:55","project":"dxpro"}
+{"ev":"break","t":"2026-12-18T12:02:10"}
+{"ev":"in","t":"2026-12-18T13:00:34","project":"dxpro"}
+{"ev":"out","t":"2026-12-18T15:21:28","note":"Fixes"}
