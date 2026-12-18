@@ -1949,4 +1949,6 @@
 {"ev":"in","t":"2026-12-17T12:47:38","project":"dxpro"}
 {"ev":"out","t":"2026-12-17T15:56:40","note":"Categorize products"}
 {"ev":"in","t":"2026-12-17T15:56:41","project":"refpro"}
-{"ev":"out","t":"2026-12-18T08:30:38","note":"Categorize products"}
+{"ev":"out","t":"2026-12-17T16:20:38","note":"Move grid units to pm table"}
+{"ev":"in","t":"2026-12-18T08:28:37","project":"refpro","task":"Move grid units to pm table"}
+{"ev":"out","t":"2026-12-18T09:24:55","note":"Move grid units to pm table"}
