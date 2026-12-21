@@ -1955,4 +1955,10 @@
 {"ev":"in","t":"2026-12-18T09:24:55","project":"dxpro"}
 {"ev":"break","t":"2026-12-18T12:02:10"}
 {"ev":"in","t":"2026-12-18T13:00:34","project":"dxpro"}
-{"ev":"out","t":"2026-12-18T15:21:28","note":"Fixes"}
+{"ev":"out","t":"2026-12-18T14:21:28","note":"Categorize products"}
+{"ev":"in","t":"2026-12-18T14:21:34","project":"dxpro"}
+{"ev":"out","t":"2026-12-18T15:31:28","note":"Fixes"}
+{"ev":"in","t":"2026-12-21T07:54:49","project":"refpro"}
+{"ev":"break","t":"2026-12-21T10:26:59"}
+{"ev":"in","t":"2026-12-21T10:27:02","project":"refpro"}
+{"ev":"out","t":"2026-12-21T10:27:18","note":"Pipe fixes"}
