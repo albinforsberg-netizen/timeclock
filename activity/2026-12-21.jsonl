@@ -326,3 +326,696 @@
 {"start":"2026-12-21T10:42:25","end":"2026-12-21T10:42:35","app":"Alacritty","title":"albin-divid@cachyos-x8664:~/code/gitlab/panasonic/dxpro-designer"}
 {"start":"2026-12-21T10:42:35","end":"2026-12-21T10:42:45","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
 {"start":"2026-12-21T10:42:45","end":"2026-12-21T10:42:50","app":"Alacritty","title":"albin-divid@cachyos-x8664:~/code/gitlab/panasonic/dxpro-designer"}
+{"start":"2026-12-21T10:42:50","end":"2026-12-21T10:44:00","app":"com.anthropic.Claude","title":"Claude"}
+{"start":"2026-12-21T10:44:00","end":"2026-12-21T10:44:05","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T10:44:05","end":"2026-12-21T10:44:10","app":"chrome-ompifgpmddkgmclendfeacglnodjjndh-Default","title":"Microsoft Teams (PWA)"}
+{"start":"2026-12-21T10:44:10","end":"2026-12-21T10:44:25","app":"chrome-pkooggnaalmfkidjmlhoelhdllpphaga-Default","title":"Outlook (PWA)"}
+{"start":"2026-12-21T10:44:25","end":"2026-12-21T10:44:36","app":"chrome-ompifgpmddkgmclendfeacglnodjjndh-Default","title":"Microsoft Teams (PWA)"}
+{"start":"2026-12-21T10:44:36","end":"2026-12-21T10:44:41","app":"chrome-pkooggnaalmfkidjmlhoelhdllpphaga-Default","title":"Outlook (PWA)"}
+{"start":"2026-12-21T10:44:41","end":"2026-12-21T10:47:26","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T10:47:26","end":"2026-12-21T10:47:31","app":"code-oss","title":"2026-11-30.jsonl - timeclock - Code - OSS"}
+{"start":"2026-12-21T10:47:31","end":"2026-12-21T10:47:36","app":"code-oss","title":".env - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T10:47:36","end":"2026-12-21T10:47:46","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T10:47:46","end":"2026-12-21T10:48:11","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T10:48:11","end":"2026-12-21T10:48:46","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T10:48:46","end":"2026-12-21T10:48:56","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T10:48:56","end":"2026-12-21T10:49:01","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T10:49:01","end":"2026-12-21T10:49:21","app":"com.anthropic.Claude","title":"Port grid zoom/routing perf to refpro-grid — Claude"}
+{"start":"2026-12-21T10:49:21","end":"2026-12-21T10:50:41","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T10:50:41","end":"2026-12-21T10:50:46","app":"chrome-ompifgpmddkgmclendfeacglnodjjndh-Default","title":"Microsoft Teams (PWA)"}
+{"start":"2026-12-21T10:50:46","end":"2026-12-21T10:51:36","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T10:51:36","end":"2026-12-21T10:51:51","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T10:51:51","end":"2026-12-21T10:51:56","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T10:51:56","end":"2026-12-21T10:52:36","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T10:52:36","end":"2026-12-21T10:52:41","app":"firefox","title":"Branches · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-21T10:52:41","end":"2026-12-21T10:52:46","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T10:52:46","end":"2026-12-21T10:53:11","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T10:53:11","end":"2026-12-21T10:53:16","app":"org.kde.konsole","title":"timeclock : bash — Konsole"}
+{"start":"2026-12-21T10:53:16","end":"2026-12-21T10:53:26","app":"Alacritty","title":"albin-divid@cachyos-x8664:~/code/gitlab/panasonic/dxpro-designer"}
+{"start":"2026-12-21T10:53:26","end":"2026-12-21T10:55:06","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T10:55:06","end":"2026-12-21T10:55:16","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T10:55:16","end":"2026-12-21T10:55:21","app":"chrome-ompifgpmddkgmclendfeacglnodjjndh-Default","title":"Microsoft Teams (PWA)"}
+{"start":"2026-12-21T10:55:21","end":"2026-12-21T10:55:26","app":"Alacritty","title":"albin-divid@cachyos-x8664:~/code/gitlab/panasonic/dxpro-designer"}
+{"start":"2026-12-21T10:55:26","end":"2026-12-21T10:56:01","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T10:56:01","end":"2026-12-21T10:57:36","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T10:57:36","end":"2026-12-21T10:57:41","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T10:57:41","end":"2026-12-21T10:58:11","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T10:58:11","end":"2026-12-21T10:58:31","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T10:58:31","end":"2026-12-21T10:59:06","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T10:59:06","end":"2026-12-21T10:59:31","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T10:59:31","end":"2026-12-21T10:59:36","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T10:59:36","end":"2026-12-21T11:00:31","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:00:31","end":"2026-12-21T11:01:06","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T11:01:06","end":"2026-12-21T11:01:36","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:01:36","end":"2026-12-21T11:01:56","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T11:01:56","end":"2026-12-21T11:02:21","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:02:21","end":"2026-12-21T11:02:36","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T11:02:36","end":"2026-12-21T11:02:51","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:02:51","end":"2026-12-21T11:03:06","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T11:03:06","end":"2026-12-21T11:03:11","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T11:03:11","end":"2026-12-21T11:03:21","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:03:21","end":"2026-12-21T11:03:26","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T11:03:26","end":"2026-12-21T11:03:46","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:03:46","end":"2026-12-21T11:04:06","app":"Alacritty","title":"albin-divid@cachyos-x8664:~/code/gitlab/panasonic/dxpro-designer"}
+{"start":"2026-12-21T11:04:06","end":"2026-12-21T11:04:21","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:04:21","end":"2026-12-21T11:04:36","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T11:04:36","end":"2026-12-21T11:04:46","app":"Alacritty","title":"albin-divid@cachyos-x8664:~/code/gitlab/panasonic/dxpro-designer"}
+{"start":"2026-12-21T11:04:46","end":"2026-12-21T11:05:31","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:05:31","end":"2026-12-21T11:06:31","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T11:06:31","end":"2026-12-21T11:06:41","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:06:41","end":"2026-12-21T11:07:16","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T11:07:16","end":"2026-12-21T11:07:26","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:07:26","end":"2026-12-21T11:07:31","app":"chrome-ompifgpmddkgmclendfeacglnodjjndh-Default","title":"Microsoft Teams (PWA)"}
+{"start":"2026-12-21T11:07:31","end":"2026-12-21T11:07:51","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T11:07:51","end":"2026-12-21T11:08:26","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:08:26","end":"2026-12-21T11:09:06","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T11:09:06","end":"2026-12-21T11:09:46","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:09:46","end":"2026-12-21T11:09:51","app":"chrome-ompifgpmddkgmclendfeacglnodjjndh-Default","title":"Microsoft Teams (PWA)"}
+{"start":"2026-12-21T11:09:51","end":"2026-12-21T11:10:11","app":"firefox","title":"Kalender — Mozilla Firefox"}
+{"start":"2026-12-21T11:10:11","end":"2026-12-21T11:10:41","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:10:41","end":"2026-12-21T11:10:51","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T11:10:51","end":"2026-12-21T11:10:56","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T11:10:56","end":"2026-12-21T11:11:26","app":"Alacritty","title":"albin-divid@cachyos-x8664:~/code/gitlab/panasonic/dxpro-designer"}
+{"start":"2026-12-21T11:11:26","end":"2026-12-21T11:11:36","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:11:36","end":"2026-12-21T11:12:01","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T11:12:01","end":"2026-12-21T11:12:36","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:12:36","end":"2026-12-21T11:13:36","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T11:13:36","end":"2026-12-21T11:14:51","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:14:51","end":"2026-12-21T11:14:56","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T11:14:56","end":"2026-12-21T11:17:22","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:17:22","end":"2026-12-21T11:17:57","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T11:17:57","end":"2026-12-21T11:18:02","app":"org.kde.spectacle","title":"Unsaved* — Spectacle"}
+{"start":"2026-12-21T11:18:02","end":"2026-12-21T11:18:32","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T11:18:32","end":"2026-12-21T11:18:42","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:18:42","end":"2026-12-21T11:19:32","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T11:19:32","end":"2026-12-21T11:20:32","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:20:32","end":"2026-12-21T11:20:47","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T11:20:47","end":"2026-12-21T11:21:17","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:21:17","end":"2026-12-21T11:21:32","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T11:21:32","end":"2026-12-21T11:21:37","app":"org.kde.spectacle","title":"Unsaved* — Spectacle"}
+{"start":"2026-12-21T11:21:37","end":"2026-12-21T11:21:52","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T11:21:52","end":"2026-12-21T11:22:42","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:22:42","end":"2026-12-21T11:23:02","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T11:23:02","end":"2026-12-21T11:23:32","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:23:32","end":"2026-12-21T11:23:37","app":"firefox","title":"Branches · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-21T11:23:37","end":"2026-12-21T11:23:47","app":"firefox","title":"Clean (2a27612b) · Commits · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-21T11:23:47","end":"2026-12-21T11:23:52","app":"firefox","title":"panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-21T11:23:52","end":"2026-12-21T11:24:17","app":"firefox","title":"Commits · client-config · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-21T11:24:17","end":"2026-12-21T11:24:27","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T11:24:27","end":"2026-12-21T11:24:42","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T11:24:42","end":"2026-12-21T11:24:52","app":"margin","title":"Time — Margin"}
+{"start":"2026-12-21T11:24:52","end":"2026-12-21T11:25:02","app":"margin","title":"Settings — Margin"}
+{"start":"2026-12-21T11:25:02","end":"2026-12-21T11:25:27","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T11:25:27","end":"2026-12-21T11:25:32","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:25:32","end":"2026-12-21T11:25:42","app":"Alacritty","title":"albin-divid@cachyos-x8664:~/code/gitlab/panasonic/dxpro-designer"}
+{"start":"2026-12-21T11:25:42","end":"2026-12-21T11:26:07","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:26:07","end":"2026-12-21T11:27:07","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T11:27:07","end":"2026-12-21T11:27:57","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:27:57","end":"2026-12-21T11:28:32","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T11:28:32","end":"2026-12-21T11:28:37","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:28:37","end":"2026-12-21T11:28:42","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T11:28:42","end":"2026-12-21T11:31:47","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T11:31:47","end":"2026-12-21T11:32:17","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T11:32:17","end":"2026-12-21T11:32:27","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T11:32:27","end":"2026-12-21T11:32:32","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T11:32:32","end":"2026-12-21T11:32:57","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:32:57","end":"2026-12-21T11:33:42","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T11:33:42","end":"2026-12-21T11:33:47","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:33:47","end":"2026-12-21T11:34:32","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T11:34:32","end":"2026-12-21T11:34:57","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:34:57","end":"2026-12-21T11:35:02","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T11:35:02","end":"2026-12-21T11:35:17","app":"Alacritty","title":"albin-divid@cachyos-x8664:~/code/gitlab/panasonic/dxpro-designer"}
+{"start":"2026-12-21T11:35:17","end":"2026-12-21T11:36:07","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:36:07","end":"2026-12-21T11:36:12","app":"chrome-ompifgpmddkgmclendfeacglnodjjndh-Default","title":"Microsoft Teams (PWA)"}
+{"start":"2026-12-21T11:36:12","end":"2026-12-21T11:36:17","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T11:36:17","end":"2026-12-21T11:36:47","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:36:47","end":"2026-12-21T11:37:27","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T11:37:27","end":"2026-12-21T11:37:32","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T11:37:32","end":"2026-12-21T11:38:02","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:38:02","end":"2026-12-21T11:38:32","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T11:38:32","end":"2026-12-21T11:39:07","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:39:07","end":"2026-12-21T11:39:17","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T11:39:17","end":"2026-12-21T11:39:27","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:39:27","end":"2026-12-21T11:39:37","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T11:39:37","end":"2026-12-21T11:39:47","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:39:47","end":"2026-12-21T11:39:57","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T11:39:57","end":"2026-12-21T11:40:47","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:40:47","end":"2026-12-21T11:41:02","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T11:41:02","end":"2026-12-21T11:41:37","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:41:37","end":"2026-12-21T11:41:42","app":"firefox","title":"Commits · client-config · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-21T11:41:42","end":"2026-12-21T11:43:52","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:43:52","end":"2026-12-21T11:45:07","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T11:45:07","end":"2026-12-21T11:45:42","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:45:42","end":"2026-12-21T11:45:47","app":"org.kde.spectacle","title":"Unsaved* — Spectacle"}
+{"start":"2026-12-21T11:45:47","end":"2026-12-21T11:46:12","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T11:46:12","end":"2026-12-21T11:46:17","app":"chrome-ompifgpmddkgmclendfeacglnodjjndh-Default","title":"Microsoft Teams (PWA)"}
+{"start":"2026-12-21T11:46:17","end":"2026-12-21T11:46:22","app":"firefox","title":"Mozilla Firefox"}
+{"start":"2026-12-21T11:46:22","end":"2026-12-21T11:46:27","app":"firefox","title":"Panasonic PRO Club — Mozilla Firefox"}
+{"start":"2026-12-21T11:46:27","end":"2026-12-21T11:47:17","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:47:17","end":"2026-12-21T11:47:22","app":"org.kde.spectacle","title":"Unsaved* — Spectacle"}
+{"start":"2026-12-21T11:47:22","end":"2026-12-21T11:47:47","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T11:47:47","end":"2026-12-21T11:48:23","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:48:23","end":"2026-12-21T11:48:28","app":"firefox","title":"Mozilla Firefox"}
+{"start":"2026-12-21T11:48:28","end":"2026-12-21T11:49:03","app":"firefox","title":"Sentry — Mozilla Firefox"}
+{"start":"2026-12-21T11:49:03","end":"2026-12-21T11:49:13","app":"firefox","title":"Feed — panasonic-0s — Sentry — Mozilla Firefox"}
+{"start":"2026-12-21T11:49:13","end":"2026-12-21T11:49:33","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:49:33","end":"2026-12-21T11:49:53","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T11:49:53","end":"2026-12-21T11:49:58","app":"chrome-ompifgpmddkgmclendfeacglnodjjndh-Default","title":"Microsoft Teams (PWA)"}
+{"start":"2026-12-21T11:49:58","end":"2026-12-21T11:50:03","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T11:50:03","end":"2026-12-21T11:50:58","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:50:58","end":"2026-12-21T11:51:08","app":"Alacritty","title":"albin-divid@cachyos-x8664:~/code/gitlab/panasonic/dxpro-designer"}
+{"start":"2026-12-21T11:51:08","end":"2026-12-21T11:52:03","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:52:03","end":"2026-12-21T11:52:08","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T11:52:08","end":"2026-12-21T11:52:13","app":"Alacritty","title":"albin-divid@cachyos-x8664:~/code/gitlab/panasonic/dxpro-designer"}
+{"start":"2026-12-21T11:52:13","end":"2026-12-21T11:52:23","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T11:52:23","end":"2026-12-21T11:52:28","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:52:28","end":"2026-12-21T11:53:38","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T11:53:38","end":"2026-12-21T11:54:28","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:54:28","end":"2026-12-21T11:55:18","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T11:55:18","end":"2026-12-21T11:56:23","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:56:23","end":"2026-12-21T11:56:38","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T11:56:38","end":"2026-12-21T11:56:48","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T11:56:48","end":"2026-12-21T11:57:03","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T11:57:03","end":"2026-12-21T11:58:03","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T11:58:03","end":"2026-12-21T11:58:08","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T11:58:08","end":"2026-12-21T11:58:18","app":"Alacritty","title":"albin-divid@cachyos-x8664:~/code/gitlab/panasonic/dxpro-designer"}
+{"start":"2026-12-21T11:58:18","end":"2026-12-21T12:00:13","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T12:00:13","end":"2026-12-21T12:00:18","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T12:00:18","end":"2026-12-21T12:00:28","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T12:00:28","end":"2026-12-21T12:00:38","app":"org.kde.spectacle","title":"Unsaved* — Spectacle"}
+{"start":"2026-12-21T12:00:38","end":"2026-12-21T12:01:18","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T12:01:18","end":"2026-12-21T12:03:08","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T12:03:08","end":"2026-12-21T12:03:13","app":"firefox","title":"Mozilla Firefox"}
+{"start":"2026-12-21T12:03:13","end":"2026-12-21T12:04:03","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T12:04:03","end":"2026-12-21T12:04:58","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T12:04:58","end":"2026-12-21T12:05:03","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T12:05:03","end":"2026-12-21T12:05:18","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T12:05:18","end":"2026-12-21T12:05:28","app":"Alacritty","title":"albin-divid@cachyos-x8664:~/code/gitlab/panasonic/dxpro-designer"}
+{"start":"2026-12-21T12:05:28","end":"2026-12-21T12:05:38","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T12:05:38","end":"2026-12-21T12:06:38","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T12:06:38","end":"2026-12-21T12:06:48","app":"Alacritty","title":"albin-divid@cachyos-x8664:~/code/gitlab/panasonic/dxpro-designer"}
+{"start":"2026-12-21T12:06:48","end":"2026-12-21T12:07:13","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T12:07:13","end":"2026-12-21T12:07:18","app":"java","title":"Dbeaver"}
+{"start":"2026-12-21T12:07:18","end":"2026-12-21T12:07:28","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T12:07:28","end":"2026-12-21T12:07:33","app":"Alacritty","title":"albin-divid@cachyos-x8664:~/code/gitlab/panasonic/dxpro-designer"}
+{"start":"2026-12-21T12:07:33","end":"2026-12-21T12:07:43","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T12:07:43","end":"2026-12-21T12:07:58","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T12:07:58","end":"2026-12-21T12:08:08","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T12:08:08","end":"2026-12-21T12:08:18","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T12:08:18","end":"2026-12-21T12:08:23","app":"Alacritty","title":"albin-divid@cachyos-x8664:~/code/gitlab/panasonic/dxpro-designer"}
+{"start":"2026-12-21T12:08:23","end":"2026-12-21T12:08:33","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T12:08:33","end":"2026-12-21T12:08:43","app":"org.kde.spectacle","title":"Unsaved* — Spectacle"}
+{"start":"2026-12-21T12:08:43","end":"2026-12-21T12:09:03","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T12:09:03","end":"2026-12-21T12:09:08","app":"chrome-ompifgpmddkgmclendfeacglnodjjndh-Default","title":"Microsoft Teams (PWA)"}
+{"start":"2026-12-21T12:09:08","end":"2026-12-21T12:09:13","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T12:09:13","end":"2026-12-21T12:09:43","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T12:09:43","end":"2026-12-21T12:09:53","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T12:09:53","end":"2026-12-21T12:10:03","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T12:10:03","end":"2026-12-21T12:10:23","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T12:10:23","end":"2026-12-21T12:10:43","app":"firefox","title":"MtP claim_ SVK overlap.pdf — Mozilla Firefox"}
+{"start":"2026-12-21T12:10:43","end":"2026-12-21T12:10:48","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T12:10:48","end":"2026-12-21T12:10:53","app":"margin","title":"Time — Margin"}
+{"start":"2026-12-21T12:10:53","end":"2026-12-21T12:11:13","app":"chrome-ompifgpmddkgmclendfeacglnodjjndh-Default","title":"Microsoft Teams (PWA)"}
+{"start":"2026-12-21T13:01:39","end":"2026-12-21T13:01:44","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T13:01:44","end":"2026-12-21T13:01:49","app":"kwin_wayland","title":""}
+{"start":"2026-12-21T13:01:49","end":"2026-12-21T13:01:54","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T13:01:54","end":"2026-12-21T13:03:49","app":"firefox","title":"Panasonic PRO Club — Mozilla Firefox"}
+{"start":"2026-12-21T13:03:49","end":"2026-12-21T13:03:59","app":"firefox","title":"Kataloger — Mozilla Firefox"}
+{"start":"2026-12-21T13:03:59","end":"2026-12-21T13:04:04","app":"firefox","title":"Icons — Mozilla Firefox"}
+{"start":"2026-12-21T13:04:04","end":"2026-12-21T13:04:14","app":"firefox","title":"Högupplösta bilder — Mozilla Firefox"}
+{"start":"2026-12-21T13:04:14","end":"2026-12-21T13:04:24","app":"firefox","title":"Kataloger — Mozilla Firefox"}
+{"start":"2026-12-21T13:04:24","end":"2026-12-21T13:04:44","app":"firefox","title":"Panasonic PRO Club — Mozilla Firefox"}
+{"start":"2026-12-21T13:04:44","end":"2026-12-21T13:04:49","app":"firefox","title":"Aquarea — Mozilla Firefox"}
+{"start":"2026-12-21T13:04:49","end":"2026-12-21T13:04:54","app":"firefox","title":"Mozilla Firefox"}
+{"start":"2026-12-21T13:04:54","end":"2026-12-21T13:05:04","app":"firefox","title":"Panasonic PRO Club — Mozilla Firefox"}
+{"start":"2026-12-21T13:05:04","end":"2026-12-21T13:05:09","app":"firefox","title":"Panasonic Heating and cooling — Mozilla Firefox"}
+{"start":"2026-12-21T13:05:09","end":"2026-12-21T13:05:19","app":"firefox","title":"Panasonic PRO Club — Mozilla Firefox"}
+{"start":"2026-12-21T13:05:19","end":"2026-12-21T13:05:29","app":"firefox","title":"Commits · client-config · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-21T13:05:29","end":"2026-12-21T13:05:34","app":"firefox","title":"panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-21T13:05:34","end":"2026-12-21T13:06:04","app":"margin","title":"Time — Margin"}
+{"start":"2026-12-21T13:06:04","end":"2026-12-21T13:06:14","app":"margin","title":"Settings — Margin"}
+{"start":"2026-12-21T13:06:14","end":"2026-12-21T13:06:19","app":"margin","title":"Time — Margin"}
+{"start":"2026-12-21T13:06:19","end":"2026-12-21T13:06:34","app":"chrome-ompifgpmddkgmclendfeacglnodjjndh-Default","title":"Microsoft Teams (PWA)"}
+{"start":"2026-12-21T13:06:34","end":"2026-12-21T13:06:39","app":"firefox","title":"panasonic · GitLab — Mozilla Firefox"}
+{"start":"2026-12-21T13:06:39","end":"2026-12-21T13:06:49","app":"org.kde.plasmashell","title":"plasmashell"}
+{"start":"2026-12-21T13:06:49","end":"2026-12-21T13:06:54","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T13:06:54","end":"2026-12-21T13:06:59","app":"firefox","title":"Mozilla Firefox"}
+{"start":"2026-12-21T13:06:59","end":"2026-12-21T13:07:09","app":"firefox","title":"Panasonic PRO Club — Mozilla Firefox"}
+{"start":"2026-12-21T13:07:09","end":"2026-12-21T13:07:44","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T13:07:44","end":"2026-12-21T13:07:49","app":"firefox","title":"Panasonic | Tavlor | Trello — Mozilla Firefox"}
+{"start":"2026-12-21T13:07:49","end":"2026-12-21T13:07:59","app":"firefox","title":"Refrigeration | Trello — Mozilla Firefox"}
+{"start":"2026-12-21T13:07:59","end":"2026-12-21T13:08:04","app":"firefox","title":"Mark old products somehow in the selector på Refrigeration | Trello — Mozilla Firefox"}
+{"start":"2026-12-21T13:08:04","end":"2026-12-21T13:08:09","app":"firefox","title":"Refrigeration | Trello — Mozilla Firefox"}
+{"start":"2026-12-21T13:08:09","end":"2026-12-21T13:08:14","app":"firefox","title":"Layers of systems på Refrigeration | Trello — Mozilla Firefox"}
+{"start":"2026-12-21T13:08:14","end":"2026-12-21T13:08:24","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T13:08:24","end":"2026-12-21T13:08:29","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T13:08:29","end":"2026-12-21T13:08:44","app":"Alacritty","title":"albin-divid@cachyos-x8664:~/code/gitlab/panasonic/dxpro-designer"}
+{"start":"2026-12-21T13:08:44","end":"2026-12-21T13:09:09","app":"firefox","title":"Vent PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T13:09:09","end":"2026-12-21T13:09:24","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T13:09:24","end":"2026-12-21T13:09:29","app":"firefox","title":"Vent PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T13:09:29","end":"2026-12-21T13:09:34","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T13:09:34","end":"2026-12-21T13:11:19","app":"firefox","title":"Vent PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T13:11:19","end":"2026-12-21T13:11:24","app":"firefox","title":"MtP claim_ SVK overlap.pdf — Mozilla Firefox"}
+{"start":"2026-12-21T13:11:24","end":"2026-12-21T13:12:34","app":"firefox","title":"Vent PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T13:12:34","end":"2026-12-21T13:12:44","app":"Alacritty","title":"albin-divid@cachyos-x8664:~/code/gitlab/panasonic/dxpro-designer"}
+{"start":"2026-12-21T13:12:44","end":"2026-12-21T13:12:59","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T13:12:59","end":"2026-12-21T13:13:09","app":"chrome-ompifgpmddkgmclendfeacglnodjjndh-Default","title":"Microsoft Teams (PWA)"}
+{"start":"2026-12-21T13:13:09","end":"2026-12-21T13:13:14","app":"firefox","title":"Sign in to your account — Mozilla Firefox"}
+{"start":"2026-12-21T13:13:14","end":"2026-12-21T13:13:44","app":"firefox","title":"Kalender — Mozilla Firefox"}
+{"start":"2026-12-21T13:13:44","end":"2026-12-21T13:13:49","app":"firefox","title":"Index - Tidrapport.Web — Mozilla Firefox"}
+{"start":"2026-12-21T13:13:49","end":"2026-12-21T13:13:54","app":"firefox","title":"Tidsrapportering - Tidrapport.Web — Mozilla Firefox"}
+{"start":"2026-12-21T13:13:54","end":"2026-12-21T13:13:59","app":"margin","title":"Time — Margin"}
+{"start":"2026-12-21T13:13:59","end":"2026-12-21T13:14:39","app":"margin","title":"Week report — Margin"}
+{"start":"2026-12-21T13:14:39","end":"2026-12-21T13:14:54","app":"margin","title":"timelog.jsonl — Margin"}
+{"start":"2026-12-21T13:14:54","end":"2026-12-21T13:14:59","app":"org.freedesktop.impl.portal.desktop.kde","title":"File Upload - Tidsrapportering - Tidrapport.Web — Mozilla Firefox"}
+{"start":"2026-12-21T13:14:59","end":"2026-12-21T13:15:14","app":"firefox","title":"Importera Excel - Tidrapport.Web — Mozilla Firefox"}
+{"start":"2026-12-21T13:15:14","end":"2026-12-21T13:15:59","app":"firefox","title":"Tidsrapportering - Tidrapport.Web — Mozilla Firefox"}
+{"start":"2026-12-21T13:15:59","end":"2026-12-21T13:18:09","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T13:18:09","end":"2026-12-21T13:18:19","app":"chrome-ompifgpmddkgmclendfeacglnodjjndh-Default","title":"Microsoft Teams (PWA)"}
+{"start":"2026-12-21T13:18:19","end":"2026-12-21T13:19:44","app":"chrome-pkooggnaalmfkidjmlhoelhdllpphaga-Default","title":"Outlook (PWA)"}
+{"start":"2026-12-21T13:19:44","end":"2026-12-21T13:21:34","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T13:21:34","end":"2026-12-21T13:21:39","app":"firefox","title":"Mozilla Firefox"}
+{"start":"2026-12-21T13:21:39","end":"2026-12-21T13:21:44","app":"firefox","title":"Sign in - Systemair Academy — Mozilla Firefox"}
+{"start":"2026-12-21T13:21:44","end":"2026-12-21T13:22:09","app":"firefox","title":"Systemair Academy | Employee view - Systemair Academy — Mozilla Firefox"}
+{"start":"2026-12-21T13:22:09","end":"2026-12-21T13:22:14","app":"firefox","title":"My enrolments - Systemair Academy — Mozilla Firefox"}
+{"start":"2026-12-21T13:22:14","end":"2026-12-21T13:22:34","app":"firefox","title":"Course Catalogue - Systemair Academy — Mozilla Firefox"}
+{"start":"2026-12-21T13:22:34","end":"2026-12-21T13:22:44","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T13:22:44","end":"2026-12-21T13:22:54","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T13:22:54","end":"2026-12-21T13:23:04","app":"Alacritty","title":"albin-divid@cachyos-x8664:~/code/gitlab/panasonic/dxpro-designer"}
+{"start":"2026-12-21T13:23:04","end":"2026-12-21T13:23:49","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T13:23:49","end":"2026-12-21T13:23:54","app":"firefox","title":"Branches · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-21T13:23:54","end":"2026-12-21T13:23:59","app":"firefox","title":"Pipeline #218713 · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-21T13:23:59","end":"2026-12-21T13:24:04","app":"firefox","title":"panasonic · GitLab — Mozilla Firefox"}
+{"start":"2026-12-21T13:24:04","end":"2026-12-21T13:24:19","app":"firefox","title":"panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-21T13:24:19","end":"2026-12-21T13:24:24","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T13:24:24","end":"2026-12-21T13:24:34","app":"chrome-pkooggnaalmfkidjmlhoelhdllpphaga-Default","title":"Outlook (PWA)"}
+{"start":"2026-12-21T13:24:34","end":"2026-12-21T13:24:39","app":"chrome-ompifgpmddkgmclendfeacglnodjjndh-Default","title":"Microsoft Teams (PWA)"}
+{"start":"2026-12-21T13:24:39","end":"2026-12-21T13:24:44","app":"google-chrome","title":"What’s new - Google Chrome"}
+{"start":"2026-12-21T13:24:44","end":"2026-12-21T13:24:49","app":"google-chrome","title":"Ref PRO Designer - Google Chrome"}
+{"start":"2026-12-21T13:24:49","end":"2026-12-21T13:24:54","app":"google-chrome","title":"panasonicproclub.com/dxdesigner/?SAMLRequest=fVJNb9swDP0rhu62YidNZyEOkDUYFqAtgjTbYZdBktlWiCx5ItWk%2F36y023tDrkJ1CPfB7lA2dlerCI9ux38ioCUnTrrUIwfDYvBCS%2FRoHCyAxSkxcPq7lZUxUT0wZPX3rJ3LZc7JCIEMt6xbPXneeMdxg7CA4QXo%2BHb7rZhz0Q9Cs4P8Kqtl4eil06id0YXEHkAaTvk7SkJ4Cr4AwT%2BF5Bq2kbFwbW9N44SE1EwKhKcmYx7eqPauBZ"}
+{"start":"2026-12-21T13:24:54","end":"2026-12-21T13:24:59","app":"google-chrome","title":"panasonicproclub.com/dxdesigner/?SAMLRequest=fVJNb9swDP0rhu62bC1pEyEOkDUYFqAbgjTbYZdBlulWiCx5IrWk%2F36K027tDrkJ1CPfB7lA1dtBriI9uR38ioCUnXrrUI4fNYvBSa%2FQoHSqB5Sk5cPqy70URSmH4Mlrb9mblusdChECGe9Ytnp93nmHsYfwAOG30fBtd1%2BzJ6IBJecHeNbWq0MxKKfQO6MLiDyAsj3y9pQE8Cb4AwT%2BF5Bq2saGg2sHbxwlJqJgmkhwYTLu8YVq41o"}
+{"start":"2026-12-21T13:24:59","end":"2026-12-21T13:25:04","app":"firefox","title":"Panasonic PRO Club — Mozilla Firefox"}
+{"start":"2026-12-21T13:25:04","end":"2026-12-21T13:25:24","app":"firefox","title":"Mozilla Firefox"}
+{"start":"2026-12-21T13:25:24","end":"2026-12-21T13:25:39","app":"firefox","title":"Panasonic PRO Club — Mozilla Firefox"}
+{"start":"2026-12-21T13:25:39","end":"2026-12-21T13:25:44","app":"firefox","title":"Mozilla Firefox"}
+{"start":"2026-12-21T13:25:44","end":"2026-12-21T13:25:49","app":"google-chrome","title":"Panasonic PRO Club - Google Chrome"}
+{"start":"2026-12-21T13:25:49","end":"2026-12-21T13:26:04","app":"google-chrome","title":"panasonicproclub.com/dxdesigner/ - Google Chrome"}
+{"start":"2026-12-21T13:26:04","end":"2026-12-21T13:26:09","app":"google-chrome","title":"panasonicproclub.com/dxdesigner/?SAMLRequest=fVLfT9swEP5XIr8nTkyXDaup1FFNVGJT1ZY98IIc5wCrjh1857X893NT2ICHvljW%2Bbv7fvimqHo7yHmkJ7eG5whI2aG3DuX40LAYnPQKDUqnekBJWm7mP2%2BkKEo5BE9ee8vetZzvUIgQyHjHsvnb9co7jD2EDYQ%2FRsPt%2BqZhT0QDSs538KKtV7tiUE6hd0YXEHkAZXvk3SEJ4G3wOwj8HyDVtI0tB9cN3jhKTETBtJHgxGTc4yvV0nV"}
+{"start":"2026-12-21T13:26:09","end":"2026-12-21T13:26:19","app":"firefox","title":"Mozilla Firefox"}
+{"start":"2026-12-21T13:26:19","end":"2026-12-21T13:26:24","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T13:26:24","end":"2026-12-21T13:26:29","app":"firefox","title":"Mozilla Firefox"}
+{"start":"2026-12-21T13:26:29","end":"2026-12-21T13:26:34","app":"google-chrome","title":"panasonicproclub.com/dxdesigner/?SAMLRequest=fVLfT9swEP5XIr8nTkyXDaup1FFNVGJT1ZY98IIc5wCrjh1857X893NT2ICHvljW%2Bbv7fvimqHo7yHmkJ7eG5whI2aG3DuX40LAYnPQKDUqnekBJWm7mP2%2BkKEo5BE9ee8vetZzvUIgQyHjHsvnb9co7jD2EDYQ%2FRsPt%2BqZhT0QDSs538KKtV7tiUE6hd0YXEHkAZXvk3SEJ4G3wOwj8HyDVtI0tB9cN3jhKTETBtJHgxGTc4yvV0nV"}
+{"start":"2026-12-21T13:26:34","end":"2026-12-21T13:26:39","app":"Alacritty","title":"albin-divid@cachyos-x8664:~/code/gitlab/panasonic/dxpro-designer"}
+{"start":"2026-12-21T13:26:39","end":"2026-12-21T13:26:54","app":"Alacritty","title":"albin-divid@cachyos-x8664:~"}
+{"start":"2026-12-21T13:26:54","end":"2026-12-21T13:26:59","app":"google-chrome","title":"panasonicproclub.com/dxdesigner/?SAMLRequest=fVLfT9swEP5XIr8nTkyXDaup1FFNVGJT1ZY98IIc5wCrjh1857X893NT2ICHvljW%2Bbv7fvimqHo7yHmkJ7eG5whI2aG3DuX40LAYnPQKDUqnekBJWm7mP2%2BkKEo5BE9ee8vetZzvUIgQyHjHsvnb9co7jD2EDYQ%2FRsPt%2BqZhT0QDSs538KKtV7tiUE6hd0YXEHkAZXvk3SEJ4G3wOwj8HyDVtI0tB9cN3jhKTETBtJHgxGTc4yvV0nV"}
+{"start":"2026-12-21T13:26:59","end":"2026-12-21T13:27:14","app":"google-chrome","title":"panasonicproclub.com/dxdesigner/?SAMLRequest=fVJLb%2BIwEP4rke%2BJExMetQgSW1QVqbtCQPfQy8pxpmDh2FmPvdB%2FXxPabtsDN2v8zXyPmSmKVnd8HvzerOFvAPTJqdUGef9RkeAMtwIVciNaQO4l38x%2FPnCW5bxz1ltpNfnUcr1DIILzyhqSzN%2Bft9ZgaMFtwP1TEh7XDxXZe98hp%2FQAL1Jbccg6YQRao2QGgToQukXanKIAWjt7AEc%2FALEmdagpmKazyvjI5L1TdfBwYVJm9"}
+{"start":"2026-12-21T13:27:14","end":"2026-12-21T13:27:24","app":"firefox","title":"Mozilla Firefox"}
+{"start":"2026-12-21T13:27:24","end":"2026-12-21T13:27:29","app":"google-chrome","title":"panasonicproclub.com/dxdesigner/?SAMLRequest=fVJLb%2BIwEP4rke%2BJExMetQgSW1QVqbtCQPfQy8pxpmDh2FmPvdB%2FXxPabtsDN2v8zXyPmSmKVnd8HvzerOFvAPTJqdUGef9RkeAMtwIVciNaQO4l38x%2FPnCW5bxz1ltpNfnUcr1DIILzyhqSzN%2Bft9ZgaMFtwP1TEh7XDxXZe98hp%2FQAL1Jbccg6YQRao2QGgToQukXanKIAWjt7AEc%2FALEmdagpmKazyvjI5L1TdfBwYVJm9"}
+{"start":"2026-12-21T13:27:29","end":"2026-12-21T13:27:34","app":"chrome-pkooggnaalmfkidjmlhoelhdllpphaga-Default","title":"Outlook (PWA)"}
+{"start":"2026-12-21T13:27:34","end":"2026-12-21T13:27:49","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T13:27:49","end":"2026-12-21T13:28:09","app":"firefox","title":"Kalender — Mozilla Firefox"}
+{"start":"2026-12-21T13:28:09","end":"2026-12-21T13:28:14","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T13:28:14","end":"2026-12-21T13:28:19","app":"firefox","title":"Mozilla Firefox"}
+{"start":"2026-12-21T13:28:19","end":"2026-12-21T13:28:24","app":"Alacritty","title":"albin-divid@cachyos-x8664:~"}
+{"start":"2026-12-21T13:28:24","end":"2026-12-21T13:28:34","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T13:28:34","end":"2026-12-21T13:28:39","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T13:28:39","end":"2026-12-21T13:28:59","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T13:28:59","end":"2026-12-21T13:29:19","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T13:29:19","end":"2026-12-21T13:29:24","app":"firefox","title":"Mozilla Firefox"}
+{"start":"2026-12-21T13:29:24","end":"2026-12-21T13:29:34","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T13:29:34","end":"2026-12-21T13:30:04","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T13:30:04","end":"2026-12-21T13:30:09","app":"firefox","title":"Refrigeration | Trello — Mozilla Firefox"}
+{"start":"2026-12-21T13:30:09","end":"2026-12-21T13:30:14","app":"firefox","title":"Mark old products somehow in the selector på Refrigeration | Trello — Mozilla Firefox"}
+{"start":"2026-12-21T13:30:14","end":"2026-12-21T13:30:19","app":"firefox","title":"Startsida | Trello — Mozilla Firefox"}
+{"start":"2026-12-21T13:30:19","end":"2026-12-21T13:30:24","app":"firefox","title":"Panasonic | Tavlor | Trello — Mozilla Firefox"}
+{"start":"2026-12-21T13:30:24","end":"2026-12-21T13:30:29","app":"firefox","title":"Mozilla Firefox"}
+{"start":"2026-12-21T13:30:29","end":"2026-12-21T13:30:54","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T13:30:54","end":"2026-12-21T13:31:04","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T13:31:04","end":"2026-12-21T13:31:17","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T13:37:30","end":"2026-12-21T13:37:45","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T13:37:45","end":"2026-12-21T13:37:55","app":"Alacritty","title":"albin-divid@cachyos-x8664:~/code/gitlab/panasonic/dxpro-designer"}
+{"start":"2026-12-21T13:37:55","end":"2026-12-21T13:39:55","app":"firefox","title":"Aquarea — Mozilla Firefox"}
+{"start":"2026-12-21T13:39:55","end":"2026-12-21T13:40:05","app":"Alacritty","title":"albin-divid@cachyos-x8664:~/code/gitlab/panasonic/dxpro-designer"}
+{"start":"2026-12-21T13:40:05","end":"2026-12-21T13:40:35","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T13:40:35","end":"2026-12-21T13:41:25","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T13:41:25","end":"2026-12-21T13:41:35","app":"firefox","title":"Login - Football auth — Mozilla Firefox"}
+{"start":"2026-12-21T13:41:35","end":"2026-12-21T13:42:45","app":"firefox","title":"FOGIS föreningsklient — Mozilla Firefox"}
+{"start":"2026-12-21T13:42:45","end":"2026-12-21T13:42:50","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T13:42:50","end":"2026-12-21T13:42:55","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T13:42:55","end":"2026-12-21T13:43:05","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T13:43:05","end":"2026-12-21T13:43:45","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T13:43:45","end":"2026-12-21T13:43:50","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T13:43:50","end":"2026-12-21T13:43:55","app":"firefox","title":"panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-21T13:43:55","end":"2026-12-21T13:44:05","app":"firefox","title":"Branches · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-21T13:44:05","end":"2026-12-21T13:44:10","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T13:44:10","end":"2026-12-21T13:44:15","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T13:44:15","end":"2026-12-21T13:44:45","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T13:44:45","end":"2026-12-21T13:45:30","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T13:45:30","end":"2026-12-21T13:47:35","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T13:47:35","end":"2026-12-21T13:47:45","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T13:47:45","end":"2026-12-21T13:47:50","app":"firefox","title":"Feed — panasonic-0s — Sentry — Mozilla Firefox"}
+{"start":"2026-12-21T13:47:50","end":"2026-12-21T13:48:00","app":"firefox","title":"Mozilla Firefox"}
+{"start":"2026-12-21T13:48:00","end":"2026-12-21T13:48:10","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T13:48:10","end":"2026-12-21T13:48:20","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T13:48:20","end":"2026-12-21T13:48:25","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T13:48:25","end":"2026-12-21T13:48:30","app":"Alacritty","title":"albin-divid@cachyos-x8664:~/code/gitlab/panasonic/dxpro-designer"}
+{"start":"2026-12-21T13:48:30","end":"2026-12-21T13:48:40","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T13:48:40","end":"2026-12-21T13:49:05","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T13:49:05","end":"2026-12-21T13:49:10","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T13:49:10","end":"2026-12-21T13:49:15","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T13:49:15","end":"2026-12-21T13:50:20","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T13:50:20","end":"2026-12-21T13:50:35","app":"firefox","title":"Kalender — Mozilla Firefox"}
+{"start":"2026-12-21T13:50:35","end":"2026-12-21T13:50:40","app":"chrome-ompifgpmddkgmclendfeacglnodjjndh-Default","title":"Microsoft Teams (PWA)"}
+{"start":"2026-12-21T13:50:40","end":"2026-12-21T13:51:05","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T13:51:05","end":"2026-12-21T13:51:50","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T13:51:50","end":"2026-12-21T13:51:55","app":"org.kde.spectacle","title":"Unsaved* — Spectacle"}
+{"start":"2026-12-21T13:51:55","end":"2026-12-21T13:52:50","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T13:52:50","end":"2026-12-21T13:54:10","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T13:54:10","end":"2026-12-21T13:56:45","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T13:56:45","end":"2026-12-21T13:57:15","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T13:57:15","end":"2026-12-21T13:57:20","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T13:57:20","end":"2026-12-21T13:57:30","app":"Alacritty","title":"albin-divid@cachyos-x8664:~/code/gitlab/panasonic/dxpro-designer"}
+{"start":"2026-12-21T13:57:30","end":"2026-12-21T13:58:20","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T13:58:20","end":"2026-12-21T13:58:35","app":"Alacritty","title":"albin-divid@cachyos-x8664:~/code/gitlab/panasonic/dxpro-designer"}
+{"start":"2026-12-21T13:58:35","end":"2026-12-21T13:58:55","app":"firefox","title":"Vent PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T13:58:55","end":"2026-12-21T13:59:05","app":"org.kde.spectacle","title":"Unsaved* — Spectacle"}
+{"start":"2026-12-21T13:59:05","end":"2026-12-21T13:59:30","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T13:59:30","end":"2026-12-21T13:59:45","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T13:59:45","end":"2026-12-21T14:00:30","app":"firefox","title":"Vent PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:00:30","end":"2026-12-21T14:00:40","app":"Alacritty","title":"albin-divid@cachyos-x8664:~/code/gitlab/panasonic/dxpro-designer"}
+{"start":"2026-12-21T14:00:40","end":"2026-12-21T14:00:50","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:00:50","end":"2026-12-21T14:01:00","app":"LibreCAD","title":"LibreCAD - [Copy principle.dxf*]"}
+{"start":"2026-12-21T14:01:00","end":"2026-12-21T14:01:05","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T14:01:05","end":"2026-12-21T14:02:10","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:02:10","end":"2026-12-21T14:02:35","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T14:02:35","end":"2026-12-21T14:03:05","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:03:05","end":"2026-12-21T14:03:10","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:03:10","end":"2026-12-21T14:03:30","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:03:30","end":"2026-12-21T14:03:35","app":"org.kde.spectacle","title":"Unsaved* — Spectacle"}
+{"start":"2026-12-21T14:03:35","end":"2026-12-21T14:03:40","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:03:40","end":"2026-12-21T14:03:45","app":"org.kde.spectacle","title":"Unsaved* — Spectacle"}
+{"start":"2026-12-21T14:03:45","end":"2026-12-21T14:04:30","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T14:04:30","end":"2026-12-21T14:04:35","app":"org.kde.spectacle","title":"Unsaved* — Spectacle"}
+{"start":"2026-12-21T14:04:35","end":"2026-12-21T14:05:40","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T14:05:40","end":"2026-12-21T14:05:55","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:05:55","end":"2026-12-21T14:06:00","app":"firefox","title":"Branches · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-21T14:06:00","end":"2026-12-21T14:06:05","app":"firefox","title":"build (#535510) · Jobs · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-21T14:06:05","end":"2026-12-21T14:06:10","app":"firefox","title":"Pipeline #218728 · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-21T14:06:10","end":"2026-12-21T14:07:05","app":"chrome-pkooggnaalmfkidjmlhoelhdllpphaga-Default","title":"Outlook (PWA)"}
+{"start":"2026-12-21T14:07:05","end":"2026-12-21T14:07:10","app":"chrome-ompifgpmddkgmclendfeacglnodjjndh-Default","title":"Microsoft Teams (PWA)"}
+{"start":"2026-12-21T14:07:10","end":"2026-12-21T14:07:25","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T14:07:25","end":"2026-12-21T14:07:41","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:07:41","end":"2026-12-21T14:07:51","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T14:07:51","end":"2026-12-21T14:07:56","app":"firefox","title":"Mozilla Firefox"}
+{"start":"2026-12-21T14:07:56","end":"2026-12-21T14:09:01","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:09:01","end":"2026-12-21T14:09:06","app":"firefox","title":"Trello — Mozilla Firefox"}
+{"start":"2026-12-21T14:09:06","end":"2026-12-21T14:09:16","app":"firefox","title":"Dx Pro Designer | Trello — Mozilla Firefox"}
+{"start":"2026-12-21T14:09:16","end":"2026-12-21T14:11:21","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:11:21","end":"2026-12-21T14:12:11","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T14:12:11","end":"2026-12-21T14:12:41","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T14:12:41","end":"2026-12-21T14:12:51","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T14:12:51","end":"2026-12-21T14:13:21","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:13:21","end":"2026-12-21T14:13:31","app":"Alacritty","title":"albin-divid@cachyos-x8664:~/code/gitlab/panasonic/dxpro-designer"}
+{"start":"2026-12-21T14:13:31","end":"2026-12-21T14:14:11","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:14:11","end":"2026-12-21T14:14:16","app":"firefox","title":"S-2-1.pdf — Mozilla Firefox"}
+{"start":"2026-12-21T14:14:16","end":"2026-12-21T14:14:21","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:14:21","end":"2026-12-21T14:14:31","app":"Alacritty","title":"albin-divid@cachyos-x8664:~/code/gitlab/panasonic/dxpro-designer"}
+{"start":"2026-12-21T14:14:31","end":"2026-12-21T14:14:41","app":"firefox","title":"Vent PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:14:41","end":"2026-12-21T14:15:01","app":"Alacritty","title":"albin-divid@cachyos-x8664:~/code/gitlab/panasonic/dxpro-designer"}
+{"start":"2026-12-21T14:15:01","end":"2026-12-21T14:15:51","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:15:51","end":"2026-12-21T14:16:01","app":"com.anthropic.Claude","title":"Claude"}
+{"start":"2026-12-21T14:16:01","end":"2026-12-21T14:16:06","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T14:16:06","end":"2026-12-21T14:20:06","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:20:06","end":"2026-12-21T14:20:26","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T14:20:26","end":"2026-12-21T14:20:31","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:20:31","end":"2026-12-21T14:20:46","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T14:20:46","end":"2026-12-21T14:21:21","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:21:21","end":"2026-12-21T14:21:36","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T14:21:36","end":"2026-12-21T14:21:41","app":"firefox","title":"panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-21T14:21:41","end":"2026-12-21T14:22:01","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:22:01","end":"2026-12-21T14:22:11","app":"firefox","title":"Service Unavailable - Fail to connect — Mozilla Firefox"}
+{"start":"2026-12-21T14:22:11","end":"2026-12-21T14:22:21","app":"firefox","title":"An error has occurred — Mozilla Firefox"}
+{"start":"2026-12-21T14:22:21","end":"2026-12-21T14:22:31","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:22:31","end":"2026-12-21T14:22:56","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T14:22:56","end":"2026-12-21T14:26:31","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:26:31","end":"2026-12-21T14:26:51","app":"firefox","title":"Feed — panasonic-0s — Sentry — Mozilla Firefox"}
+{"start":"2026-12-21T14:26:51","end":"2026-12-21T14:27:41","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:27:41","end":"2026-12-21T14:27:46","app":"firefox","title":"Sentry — Mozilla Firefox"}
+{"start":"2026-12-21T14:27:46","end":"2026-12-21T14:28:01","app":"firefox","title":"Error: Timed out after 30000 ms waiting for lock system.ffd1b344-b401-47f4-8b0d-64677f7c4556 — panasonic-0s — dxpro — Mozilla Firefox"}
+{"start":"2026-12-21T14:28:01","end":"2026-12-21T14:28:06","app":"firefox","title":"Feed — panasonic-0s — Sentry — Mozilla Firefox"}
+{"start":"2026-12-21T14:28:06","end":"2026-12-21T14:28:21","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:28:21","end":"2026-12-21T14:28:26","app":"firefox","title":"Feed — panasonic-0s — Sentry — Mozilla Firefox"}
+{"start":"2026-12-21T14:28:26","end":"2026-12-21T14:28:46","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:28:46","end":"2026-12-21T14:28:51","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:28:51","end":"2026-12-21T14:29:21","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T14:29:21","end":"2026-12-21T14:29:56","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:29:56","end":"2026-12-21T14:30:01","app":"chrome-ompifgpmddkgmclendfeacglnodjjndh-Default","title":"Microsoft Teams (PWA)"}
+{"start":"2026-12-21T14:30:01","end":"2026-12-21T14:30:21","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T14:30:21","end":"2026-12-21T14:30:56","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:30:56","end":"2026-12-21T14:31:06","app":"firefox","title":"Feed — panasonic-0s — Sentry — Mozilla Firefox"}
+{"start":"2026-12-21T14:31:06","end":"2026-12-21T14:31:41","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:31:41","end":"2026-12-21T14:31:46","app":"chrome-ompifgpmddkgmclendfeacglnodjjndh-Default","title":"Microsoft Teams (PWA)"}
+{"start":"2026-12-21T14:31:46","end":"2026-12-21T14:31:51","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T14:31:51","end":"2026-12-21T14:31:56","app":"firefox","title":"Mozilla Firefox"}
+{"start":"2026-12-21T14:31:56","end":"2026-12-21T14:32:06","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:32:06","end":"2026-12-21T14:32:51","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T14:32:51","end":"2026-12-21T14:33:16","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:33:16","end":"2026-12-21T14:33:31","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T14:33:31","end":"2026-12-21T14:34:31","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:34:31","end":"2026-12-21T14:34:46","app":"Alacritty","title":"albin-divid@cachyos-x8664:~/code/gitlab/panasonic/dxpro-designer"}
+{"start":"2026-12-21T14:34:46","end":"2026-12-21T14:35:01","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:35:01","end":"2026-12-21T14:35:16","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T14:35:16","end":"2026-12-21T14:35:31","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T14:35:31","end":"2026-12-21T14:36:21","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:36:21","end":"2026-12-21T14:36:26","app":"firefox","title":"Branches · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-21T14:36:26","end":"2026-12-21T14:36:31","app":"firefox","title":"Feed — panasonic-0s — Sentry — Mozilla Firefox"}
+{"start":"2026-12-21T14:36:31","end":"2026-12-21T14:36:36","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:36:36","end":"2026-12-21T14:36:46","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T14:36:46","end":"2026-12-21T14:37:36","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:37:36","end":"2026-12-21T14:37:41","app":"firefox","title":"Firefox Profiler — Mozilla Firefox"}
+{"start":"2026-12-21T14:37:41","end":"2026-12-21T14:38:11","app":"firefox","title":"Firefox 162 – Linux – 2026-12-21, 13:37:28 UTC – Firefox Profiler — Mozilla Firefox"}
+{"start":"2026-12-21T14:38:11","end":"2026-12-21T14:38:16","app":"org.kde.dolphin","title":"Downloads — Dolphin"}
+{"start":"2026-12-21T14:38:16","end":"2026-12-21T14:38:31","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T14:38:31","end":"2026-12-21T14:38:57","app":"firefox","title":"Firefox 162 – Linux – 2026-12-21, 13:37:28 UTC – Firefox Profiler — Mozilla Firefox"}
+{"start":"2026-12-21T14:38:57","end":"2026-12-21T14:39:37","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:39:37","end":"2026-12-21T14:39:47","app":"firefox","title":"Kalender — Mozilla Firefox"}
+{"start":"2026-12-21T14:39:47","end":"2026-12-21T14:40:07","app":"chrome-pkooggnaalmfkidjmlhoelhdllpphaga-Default","title":"Outlook (PWA)"}
+{"start":"2026-12-21T14:40:07","end":"2026-12-21T14:40:12","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T14:40:12","end":"2026-12-21T14:40:37","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T14:40:37","end":"2026-12-21T14:40:42","app":"firefox","title":"Sign in to divid-id — Mozilla Firefox"}
+{"start":"2026-12-21T14:40:42","end":"2026-12-21T14:40:47","app":"firefox","title":"Kalender — Mozilla Firefox"}
+{"start":"2026-12-21T14:40:47","end":"2026-12-21T14:41:07","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:47:22","end":"2026-12-21T14:47:32","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:47:32","end":"2026-12-21T14:47:57","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T14:47:57","end":"2026-12-21T14:48:07","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:48:07","end":"2026-12-21T14:48:37","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T14:48:37","end":"2026-12-21T14:48:52","app":"firefox","title":"Branches · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-21T14:48:52","end":"2026-12-21T14:49:07","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:49:07","end":"2026-12-21T14:49:27","app":"firefox","title":"Firefox 162 – Linux – 2026-12-21, 13:48:59 UTC – Firefox Profiler — Mozilla Firefox"}
+{"start":"2026-12-21T14:49:27","end":"2026-12-21T14:49:32","app":"org.kde.dolphin","title":"Downloads — Dolphin"}
+{"start":"2026-12-21T14:49:32","end":"2026-12-21T14:51:42","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T14:51:42","end":"2026-12-21T14:51:47","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:51:47","end":"2026-12-21T14:52:12","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T14:52:12","end":"2026-12-21T14:52:32","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T14:52:32","end":"2026-12-21T14:52:42","app":"Alacritty","title":"albin-divid@cachyos-x8664:~"}
+{"start":"2026-12-21T14:52:42","end":"2026-12-21T14:52:57","app":"Alacritty","title":"albin-divid@cachyos-x8664:~/code/gitlab/panasonic/dxpro-designer"}
+{"start":"2026-12-21T14:52:57","end":"2026-12-21T14:53:02","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T14:53:02","end":"2026-12-21T14:53:12","app":"Alacritty","title":"albin-divid@cachyos-x8664:~/code/gitlab/panasonic/dxpro-designer"}
+{"start":"2026-12-21T14:53:12","end":"2026-12-21T14:53:17","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T14:53:17","end":"2026-12-21T14:53:22","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:53:22","end":"2026-12-21T14:53:27","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T14:53:27","end":"2026-12-21T14:53:47","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:53:47","end":"2026-12-21T14:54:07","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T14:54:07","end":"2026-12-21T14:54:27","app":"Alacritty","title":"albin-divid@cachyos-x8664:~/code/gitlab/panasonic/dxpro-designer"}
+{"start":"2026-12-21T14:54:27","end":"2026-12-21T14:54:37","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:54:37","end":"2026-12-21T14:54:42","app":"chrome-ompifgpmddkgmclendfeacglnodjjndh-Default","title":"Microsoft Teams (PWA)"}
+{"start":"2026-12-21T14:54:42","end":"2026-12-21T14:54:47","app":"chrome-pkooggnaalmfkidjmlhoelhdllpphaga-Default","title":"Outlook (PWA)"}
+{"start":"2026-12-21T14:54:47","end":"2026-12-21T14:56:17","app":"Alacritty","title":"albin-divid@cachyos-x8664:~/code/gitlab/panasonic/dxpro-designer"}
+{"start":"2026-12-21T14:56:17","end":"2026-12-21T14:56:27","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T14:56:27","end":"2026-12-21T14:56:32","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:56:32","end":"2026-12-21T14:56:42","app":"Alacritty","title":"albin-divid@cachyos-x8664:~/code/gitlab/panasonic/dxpro-designer"}
+{"start":"2026-12-21T14:56:42","end":"2026-12-21T14:56:47","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:56:47","end":"2026-12-21T14:56:52","app":"Alacritty","title":"albin-divid@cachyos-x8664:~/code/gitlab/panasonic/dxpro-designer"}
+{"start":"2026-12-21T14:56:52","end":"2026-12-21T14:58:17","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:58:17","end":"2026-12-21T14:58:22","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T14:58:22","end":"2026-12-21T14:59:07","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T14:59:07","end":"2026-12-21T14:59:27","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T14:59:27","end":"2026-12-21T14:59:32","app":"firefox","title":"Branches · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-21T14:59:32","end":"2026-12-21T14:59:42","app":"chrome-ompifgpmddkgmclendfeacglnodjjndh-Default","title":"Microsoft Teams (PWA)"}
+{"start":"2026-12-21T14:59:42","end":"2026-12-21T14:59:52","app":"chrome-pkooggnaalmfkidjmlhoelhdllpphaga-Default","title":"Outlook (PWA)"}
+{"start":"2026-12-21T14:59:52","end":"2026-12-21T15:02:27","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:02:27","end":"2026-12-21T15:02:37","app":"Alacritty","title":"albin-divid@cachyos-x8664:~/code/gitlab/panasonic/dxpro-designer"}
+{"start":"2026-12-21T15:02:37","end":"2026-12-21T15:02:47","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T15:02:47","end":"2026-12-21T15:03:07","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T15:03:07","end":"2026-12-21T15:03:37","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:03:37","end":"2026-12-21T15:03:47","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T15:03:47","end":"2026-12-21T15:04:02","app":"code-oss","title":"memoize-last.test.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:04:02","end":"2026-12-21T15:04:07","app":"com.anthropic.Claude","title":"DXPro grid performance improvements — Claude"}
+{"start":"2026-12-21T15:04:07","end":"2026-12-21T15:04:12","app":"code-oss","title":"editor.tsx (Index) (editor.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:04:12","end":"2026-12-21T15:04:17","app":"code-oss","title":"view.tsx (Index) (view.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:04:17","end":"2026-12-21T15:04:22","app":"code-oss","title":"auto-property.tsx (Index) (auto-property.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:04:22","end":"2026-12-21T15:04:27","app":"code-oss","title":"property.tsx (Index) (property.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:04:27","end":"2026-12-21T15:04:32","app":"code-oss","title":"room-table.tsx (Index) (room-table.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:04:32","end":"2026-12-21T15:04:37","app":"code-oss","title":"alerts.tsx (Index) (alerts.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:04:37","end":"2026-12-21T15:04:42","app":"code-oss","title":"branch-information.tsx (Index) (branch-information.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:04:42","end":"2026-12-21T15:04:47","app":"code-oss","title":"modals.tsx (Index) (modals.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:04:47","end":"2026-12-21T15:04:52","app":"code-oss","title":"section-editor-modal.tsx (Index) (section-editor-modal.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:04:52","end":"2026-12-21T15:04:57","app":"code-oss","title":"statusbar.tsx (Index) (statusbar.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:04:57","end":"2026-12-21T15:05:07","app":"code-oss","title":"duties-paci.tsx (Index) (duties-paci.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:05:07","end":"2026-12-21T15:05:12","app":"code-oss","title":"duties.tsx (Index) (duties.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:05:12","end":"2026-12-21T15:05:22","app":"code-oss","title":"grid-toolbar.tsx (Index) (grid-toolbar.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:05:22","end":"2026-12-21T15:05:27","app":"code-oss","title":"system-toolbar.tsx (Index) (system-toolbar.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:05:27","end":"2026-12-21T15:05:32","app":"code-oss","title":"toolbar-mounting-pipe-actions.tsx (Index) (toolbar-mounting-pipe-actions.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:05:32","end":"2026-12-21T15:05:37","app":"code-oss","title":"toolbar-principle-pipe-actions.tsx (Index) (toolbar-principle-pipe-actions.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:05:37","end":"2026-12-21T15:05:47","app":"code-oss","title":"alert-icon.tsx (Index) (alert-icon.tsx (Index)) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:05:47","end":"2026-12-21T15:05:52","app":"code-oss","title":"cell-amount.tsx (Index) (cell-amount.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:05:52","end":"2026-12-21T15:05:57","app":"code-oss","title":"limit-density-modal.tsx (Index) (limit-density-modal.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:05:57","end":"2026-12-21T15:06:02","app":"code-oss","title":"room-row.tsx (Index) (room-row.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:06:02","end":"2026-12-21T15:06:12","app":"code-oss","title":"small-table.tsx (Index) (small-table.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:06:12","end":"2026-12-21T15:06:17","app":"code-oss","title":"elements.tsx (Index) (elements.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:06:17","end":"2026-12-21T15:06:22","app":"code-oss","title":"limits-paci.tsx (Index) (limits-paci.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:06:22","end":"2026-12-21T15:06:27","app":"code-oss","title":"limits.tsx (Index) (limits.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:06:27","end":"2026-12-21T15:06:32","app":"code-oss","title":"details-table-modal.tsx (Index) (details-table-modal.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:06:32","end":"2026-12-21T15:06:37","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T15:06:37","end":"2026-12-21T15:06:42","app":"code-oss","title":"view.tsx (Index) (view.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:06:42","end":"2026-12-21T15:06:47","app":"code-oss","title":"new-refrigeration-system-toolbar.tsx (Index) (new-refrigeration-system-toolbar.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:06:47","end":"2026-12-21T15:06:57","app":"code-oss","title":"calculation-progress.ts (Index) (calculation-progress.ts (Index)) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:06:57","end":"2026-12-21T15:07:02","app":"code-oss","title":"state.ts (Index) (state.ts) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:07:02","end":"2026-12-21T15:07:07","app":"code-oss","title":"accessories-list.tsx (Index) (accessories-list.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:07:07","end":"2026-12-21T15:07:12","app":"code-oss","title":"calculate-capacity.tsx (Index) (calculate-capacity.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:07:12","end":"2026-12-21T15:07:17","app":"code-oss","title":"eev-capacity-table.tsx (Index) (eev-capacity-table.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:07:17","end":"2026-12-21T15:07:27","app":"code-oss","title":"main-result-table.tsx (Index) (main-result-table.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:07:27","end":"2026-12-21T15:07:37","app":"code-oss","title":"pipe-capacity-table.tsx (Index) (pipe-capacity-table.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:07:37","end":"2026-12-21T15:08:07","app":"code-oss","title":"pipe-table.tsx (Index) (pipe-table.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:08:07","end":"2026-12-21T15:08:12","app":"code-oss","title":"right-column.tsx (Index) (right-column.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:08:12","end":"2026-12-21T15:08:17","app":"code-oss","title":"sound-table.tsx (Index) (sound-table.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:08:17","end":"2026-12-21T15:08:22","app":"code-oss","title":"unit-editor.tsx (Index) (unit-editor.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:08:22","end":"2026-12-21T15:08:27","app":"code-oss","title":"grid-toolbar.tsx (Index) (grid-toolbar.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:08:27","end":"2026-12-21T15:08:32","app":"code-oss","title":"toolbar-buttons.tsx (Deleted) (toolbar-buttons.tsx (Deleted)) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:08:32","end":"2026-12-21T15:08:47","app":"code-oss","title":"system-toolbar.tsx (Index) (system-toolbar.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:08:47","end":"2026-12-21T15:08:52","app":"code-oss","title":"app-bar.tsx (Index) (app-bar.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:08:52","end":"2026-12-21T15:08:57","app":"code-oss","title":"hover-card.tsx (Index) (hover-card.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:08:57","end":"2026-12-21T15:09:07","app":"code-oss","title":"icon-button.tsx (Index) (icon-button.tsx (Index)) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:09:07","end":"2026-12-21T15:09:12","app":"code-oss","title":"toolbar-buttons.tsx (Index) (toolbar-buttons.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:09:12","end":"2026-12-21T15:09:17","app":"code-oss","title":"mantine-theme.tsx (Index) (mantine-theme.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:09:17","end":"2026-12-21T15:09:27","app":"code-oss","title":"button.module.css (Index) (button.module.css) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:09:27","end":"2026-12-21T15:09:32","app":"code-oss","title":"input.module.css (Index) (input.module.css) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:09:32","end":"2026-12-21T15:09:37","app":"code-oss","title":"text-field.module.css (Index) (text-field.module.css) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:09:37","end":"2026-12-21T15:09:42","app":"code-oss","title":"new-project.tsx (Working Tree) (new-project.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:09:42","end":"2026-12-21T15:09:52","app":"code-oss","title":"view.tsx (Working Tree) (view.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:09:52","end":"2026-12-21T15:09:57","app":"code-oss","title":"wizard-step.tsx (Working Tree) (wizard-step.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:09:57","end":"2026-12-21T15:10:02","app":"code-oss","title":"access-information-dialog.tsx (Working Tree) (access-information-dialog.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:10:02","end":"2026-12-21T15:10:07","app":"code-oss","title":"view.tsx (Working Tree) (view.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:10:07","end":"2026-12-21T15:10:12","app":"code-oss","title":"room-table.tsx (Working Tree) (room-table.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:10:12","end":"2026-12-21T15:10:17","app":"code-oss","title":"replace-control-dialog.tsx (Working Tree) (replace-control-dialog.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:10:17","end":"2026-12-21T15:10:22","app":"code-oss","title":"select-box.ts (Working Tree) (select-box.ts) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:10:22","end":"2026-12-21T15:10:27","app":"code-oss","title":"● select-box.ts (Working Tree) (select-box.ts) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:10:27","end":"2026-12-21T15:10:32","app":"code-oss","title":"view-loaded.tsx (Working Tree) (view-loaded.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:10:32","end":"2026-12-21T15:10:37","app":"code-oss","title":"add-control-group-dialog.tsx (Working Tree) (add-control-group-dialog.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:10:37","end":"2026-12-21T15:10:42","app":"code-oss","title":"● drag-and-drop.tsx (Working Tree) (drag-and-drop.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:10:42","end":"2026-12-21T15:10:47","app":"code-oss","title":"generate-dxf-waiting.tsx (Deleted) (generate-dxf-waiting.tsx (Deleted)) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:10:47","end":"2026-12-21T15:10:52","app":"code-oss","title":"● heat-recovery-box-info.tsx (Working Tree) (heat-recovery-box-info.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:10:52","end":"2026-12-21T15:10:57","app":"code-oss","title":"left-column.tsx (Working Tree) (left-column.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:10:57","end":"2026-12-21T15:11:02","app":"code-oss","title":"memo-panel.ts (Working Tree) (memo-panel.ts) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:11:02","end":"2026-12-21T15:11:07","app":"code-oss","title":"modals.tsx (Working Tree) (modals.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:11:07","end":"2026-12-21T15:11:12","app":"code-oss","title":"right-column.tsx (Working Tree) (right-column.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:11:12","end":"2026-12-21T15:11:17","app":"code-oss","title":"switching-pipe-system-dialog.tsx (Working Tree) (switching-pipe-system-dialog.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:11:17","end":"2026-12-21T15:11:22","app":"code-oss","title":"unit-info.tsx (Working Tree) (unit-info.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:11:22","end":"2026-12-21T15:11:27","app":"code-oss","title":"● system-toolbar.tsx (Working Tree) (system-toolbar.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:11:27","end":"2026-12-21T15:11:32","app":"code-oss","title":"small-table.tsx (Working Tree) (small-table.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:11:32","end":"2026-12-21T15:11:37","app":"code-oss","title":"details-table-modal.tsx (Working Tree) (details-table-modal.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:11:37","end":"2026-12-21T15:11:42","app":"code-oss","title":"design-conditions.tsx (Working Tree) (design-conditions.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:11:42","end":"2026-12-21T15:11:47","app":"code-oss","title":"● design-conditions.tsx (Working Tree) (design-conditions.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:11:47","end":"2026-12-21T15:11:52","app":"code-oss","title":"component.tsx (Working Tree) (component.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:11:52","end":"2026-12-21T15:12:07","app":"code-oss","title":"view.tsx (Working Tree) (view.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:12:07","end":"2026-12-21T15:12:12","app":"code-oss","title":"calculation-table.tsx (Working Tree) (calculation-table.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:12:12","end":"2026-12-21T15:12:22","app":"code-oss","title":"evaporation-temperature.tsx (Working Tree) (evaporation-temperature.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:12:22","end":"2026-12-21T15:12:27","app":"code-oss","title":"state.ts (Working Tree) (state.ts) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:12:27","end":"2026-12-21T15:12:32","app":"code-oss","title":"● view.tsx (Working Tree) (view.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:12:32","end":"2026-12-21T15:12:37","app":"code-oss","title":"view.tsx (Working Tree) (view.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:12:37","end":"2026-12-21T15:12:42","app":"code-oss","title":"indoor-unit-zero-volume-dialog.tsx (Working Tree) (indoor-unit-zero-volume-dialog.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:12:42","end":"2026-12-21T15:12:47","app":"code-oss","title":"left-column.tsx (Working Tree) (left-column.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:12:47","end":"2026-12-21T15:12:52","app":"code-oss","title":"memo-panel.ts (Working Tree) (memo-panel.ts) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:12:52","end":"2026-12-21T15:13:03","app":"code-oss","title":"print-dialog.tsx (Working Tree) (print-dialog.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:13:03","end":"2026-12-21T15:13:08","app":"code-oss","title":"right-column.tsx (Working Tree) (right-column.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:13:08","end":"2026-12-21T15:13:13","app":"code-oss","title":"section-editor-modal.tsx (Working Tree) (section-editor-modal.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:13:13","end":"2026-12-21T15:13:23","app":"code-oss","title":"select-pipes.tsx (Working Tree) (select-pipes.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:13:23","end":"2026-12-21T15:13:28","app":"code-oss","title":"system-note.tsx (Working Tree) (system-note.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:13:28","end":"2026-12-21T15:13:33","app":"code-oss","title":"pipe-hover-info.tsx (Working Tree) (pipe-hover-info.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:13:33","end":"2026-12-21T15:13:38","app":"code-oss","title":"pipe-label-info.tsx (Working Tree) (pipe-label-info.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:13:38","end":"2026-12-21T15:13:43","app":"code-oss","title":"view.tsx (Working Tree) (view.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:13:43","end":"2026-12-21T15:13:48","app":"code-oss","title":"elements.tsx (Working Tree) (elements.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:13:48","end":"2026-12-21T15:13:53","app":"code-oss","title":"view.tsx (Working Tree) (view.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:13:53","end":"2026-12-21T15:13:58","app":"code-oss","title":"multi-property-selector-row.tsx (Working Tree) (multi-property-selector-row.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:13:58","end":"2026-12-21T15:14:03","app":"code-oss","title":"multi-property-selector.tsx (Working Tree) (multi-property-selector.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:14:03","end":"2026-12-21T15:14:08","app":"code-oss","title":"rooms.tsx (Working Tree) (rooms.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:14:08","end":"2026-12-21T15:14:13","app":"code-oss","title":"wizard-step.tsx (Working Tree) (wizard-step.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:14:13","end":"2026-12-21T15:14:18","app":"code-oss","title":"statusbar.tsx (Working Tree) (statusbar.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:14:18","end":"2026-12-21T15:14:33","app":"code-oss","title":"duct-properties.tsx (Working Tree) (duct-properties.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:14:33","end":"2026-12-21T15:14:38","app":"code-oss","title":"materials-list.tsx (Working Tree) (materials-list.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:14:38","end":"2026-12-21T15:14:43","app":"code-oss","title":"airflow-calculation.tsx (Working Tree) (airflow-calculation.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:14:43","end":"2026-12-21T15:14:48","app":"code-oss","title":"calculating-overlay.tsx (Working Tree) (calculating-overlay.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:14:48","end":"2026-12-21T15:15:03","app":"code-oss","title":"● calculating-overlay.tsx (Working Tree) (calculating-overlay.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:15:03","end":"2026-12-21T15:15:08","app":"code-oss","title":"hover-card.tsx (Working Tree) (hover-card.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:15:08","end":"2026-12-21T15:15:13","app":"code-oss","title":"● hover-card.tsx (Working Tree) (hover-card.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:15:13","end":"2026-12-21T15:15:38","app":"code-oss","title":"statistics-admin.tsx (Working Tree) (statistics-admin.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:15:38","end":"2026-12-21T15:15:48","app":"code-oss","title":"button.tsx (Working Tree) (button.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:15:48","end":"2026-12-21T15:15:53","app":"code-oss","title":"disclaimer-modal.tsx (Working Tree) (disclaimer-modal.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:15:53","end":"2026-12-21T15:15:58","app":"code-oss","title":"dropdown-button.tsx (Working Tree) (dropdown-button.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:15:58","end":"2026-12-21T15:16:03","app":"code-oss","title":"memo-panel.test.ts (Working Tree) (memo-panel.test.ts) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:16:03","end":"2026-12-21T15:16:08","app":"code-oss","title":"memo-panel.ts (Working Tree) (memo-panel.ts) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:16:08","end":"2026-12-21T15:16:13","app":"code-oss","title":"modal.tsx (Working Tree) (modal.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:16:13","end":"2026-12-21T15:16:18","app":"code-oss","title":"amount-format-selector.tsx (Working Tree) (amount-format-selector.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:16:18","end":"2026-12-21T15:16:23","app":"code-oss","title":"● grid-svg.tsx (Working Tree) (grid-svg.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:16:23","end":"2026-12-21T15:16:28","app":"code-oss","title":"memo-structural.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:16:28","end":"2026-12-21T15:16:33","app":"code-oss","title":"● memo-structural.ts - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:16:33","end":"2026-12-21T15:16:38","app":"code-oss","title":"vrf-components-render.tsx (Working Tree) (vrf-components-render.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:16:38","end":"2026-12-21T15:16:43","app":"code-oss","title":"cells.tsx (Working Tree) (cells.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:16:43","end":"2026-12-21T15:16:53","app":"code-oss","title":"grid-svg.tsx (Working Tree) (grid-svg.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:16:53","end":"2026-12-21T15:17:03","app":"code-oss","title":"● paths.tsx (Working Tree) (paths.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:17:03","end":"2026-12-21T15:17:23","app":"code-oss","title":"paths.tsx (Working Tree) (paths.tsx) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:17:23","end":"2026-12-21T15:19:03","app":"code-oss","title":"paths.tsx - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:19:03","end":"2026-12-21T15:19:08","app":"chrome-ompifgpmddkgmclendfeacglnodjjndh-Default","title":"Microsoft Teams (PWA)"}
+{"start":"2026-12-21T15:19:08","end":"2026-12-21T15:19:13","app":"chrome-pkooggnaalmfkidjmlhoelhdllpphaga-Default","title":"Outlook (PWA)"}
+{"start":"2026-12-21T15:19:13","end":"2026-12-21T15:19:58","app":"code-oss","title":"paths.tsx - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:19:58","end":"2026-12-21T15:20:13","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T15:20:13","end":"2026-12-21T15:20:28","app":"Alacritty","title":"albin-divid@cachyos-x8664:~/code/gitlab/panasonic/dxpro-designer"}
+{"start":"2026-12-21T15:20:28","end":"2026-12-21T15:21:28","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T15:21:28","end":"2026-12-21T15:21:33","app":"code-oss","title":"paths.tsx - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:21:33","end":"2026-12-21T15:21:43","app":"com.anthropic.Claude","title":"Claude"}
+{"start":"2026-12-21T15:24:58","end":"2026-12-21T15:25:58","app":"com.anthropic.Claude","title":"DXF export e2e test failures — Claude"}
+{"start":"2026-12-21T15:25:58","end":"2026-12-21T15:26:03","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T15:26:03","end":"2026-12-21T15:26:13","app":"firefox","title":"Ref PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T15:26:13","end":"2026-12-21T15:26:23","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T15:26:23","end":"2026-12-21T15:29:03","app":"code-oss","title":"paths.tsx - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:29:03","end":"2026-12-21T15:29:28","app":"com.anthropic.Claude","title":"DXF export e2e test failures — Claude"}
+{"start":"2026-12-21T15:29:28","end":"2026-12-21T15:29:33","app":"chrome-ompifgpmddkgmclendfeacglnodjjndh-Default","title":"Microsoft Teams (PWA)"}
+{"start":"2026-12-21T15:29:33","end":"2026-12-21T15:29:38","app":"firefox","title":"Branches · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-21T15:29:38","end":"2026-12-21T15:29:48","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T15:29:48","end":"2026-12-21T15:31:38","app":"com.anthropic.Claude","title":"DXF export e2e test failures — Claude"}
+{"start":"2026-12-21T15:31:38","end":"2026-12-21T15:32:23","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T15:32:23","end":"2026-12-21T15:32:28","app":"com.anthropic.Claude","title":"DXF export e2e test failures — Claude"}
+{"start":"2026-12-21T15:32:28","end":"2026-12-21T15:32:33","app":"code-oss","title":"paths.tsx - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:32:33","end":"2026-12-21T15:34:33","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T15:34:33","end":"2026-12-21T15:34:48","app":"code-oss","title":"paths.tsx - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:34:48","end":"2026-12-21T15:34:53","app":"firefox","title":"Sentry — Mozilla Firefox"}
+{"start":"2026-12-21T15:34:53","end":"2026-12-21T15:34:58","app":"firefox","title":"Feed — panasonic-0s — Sentry — Mozilla Firefox"}
+{"start":"2026-12-21T15:34:58","end":"2026-12-21T15:35:03","app":"firefox","title":"Mozilla Firefox"}
+{"start":"2026-12-21T15:35:03","end":"2026-12-21T15:37:33","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T15:37:33","end":"2026-12-21T15:37:38","app":"Alacritty","title":"albin-divid@cachyos-x8664:~/code/gitlab/panasonic/dxpro-designer"}
+{"start":"2026-12-21T15:37:38","end":"2026-12-21T15:38:38","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T15:38:38","end":"2026-12-21T15:39:18","app":"code-oss","title":"paths.tsx - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:39:18","end":"2026-12-21T15:40:03","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T15:40:03","end":"2026-12-21T15:40:13","app":"firefox","title":"Branches · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-21T15:40:13","end":"2026-12-21T15:40:28","app":"chrome-pkooggnaalmfkidjmlhoelhdllpphaga-Default","title":"Outlook (PWA)"}
+{"start":"2026-12-21T15:40:28","end":"2026-12-21T15:40:33","app":"firefox","title":"Sign in to divid-id — Mozilla Firefox"}
+{"start":"2026-12-21T15:40:33","end":"2026-12-21T15:40:53","app":"firefox","title":"Kalender — Mozilla Firefox"}
+{"start":"2026-12-21T15:40:53","end":"2026-12-21T15:40:58","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T15:40:58","end":"2026-12-21T15:41:03","app":"com.anthropic.Claude","title":"DXF export e2e test failures — Claude"}
+{"start":"2026-12-21T15:41:03","end":"2026-12-21T15:41:08","app":"code-oss","title":"paths.tsx - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:41:08","end":"2026-12-21T15:41:13","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-21T15:41:13","end":"2026-12-21T15:41:18","app":"firefox","title":"Pipeline #218759 · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-21T15:41:18","end":"2026-12-21T15:41:23","app":"firefox","title":"Branches · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-21T15:41:23","end":"2026-12-21T15:42:48","app":"firefox","title":"Dx Pro Designer | Trello — Mozilla Firefox"}
+{"start":"2026-12-21T15:42:48","end":"2026-12-21T15:42:58","app":"code-oss","title":"paths.tsx - dxpro-designer - Code - OSS"}
+{"start":"2026-12-21T15:42:58","end":"2026-12-21T15:43:08","app":"margin","title":"timelog.jsonl — Margin"}
