@@ -1969,3 +1969,6 @@
 {"ev":"in","t":"2026-12-22T07:58:23","project":"refpro"}
 {"ev":"out","t":"2026-12-22T10:54:46","note":"Downsize pipe"}
 {"ev":"in","t":"2026-12-22T10:54:46","project":"aquarea"}
+{"ev":"break","t":"2026-12-22T12:20:23"}
+{"ev":"in","t":"2026-12-22T12:55:01","project":"aquarea"}
+{"ev":"out","t":"2026-12-22T15:07:23","note":"Hyrdaulics"}
