@@ -1021,3 +1021,18 @@
 {"start":"2026-12-21T15:42:58","end":"2026-12-21T15:43:08","app":"margin","title":"timelog.jsonl — Margin"}
 {"start":"2026-12-21T15:43:08","end":"2026-12-21T15:43:18","app":"margin","title":"Time — Margin"}
 {"start":"2026-12-21T15:43:18","end":"2026-12-21T15:43:28","app":"org.kde.plasmashell","title":"plasmashell"}
+{"start":"2026-12-21T21:26:32","end":"2026-12-21T21:26:42","app":"margin","title":"Time — Margin"}
+{"start":"2026-12-21T21:26:42","end":"2026-12-21T21:26:47","app":"margin","title":"Log check — Margin"}
+{"start":"2026-12-21T21:26:47","end":"2026-12-21T21:27:02","app":"margin","title":"timelog.jsonl — Margin"}
+{"start":"2026-12-21T21:27:02","end":"2026-12-21T21:27:12","app":"margin","title":"Time — Margin"}
+{"start":"2026-12-21T21:27:12","end":"2026-12-21T21:27:17","app":"margin","title":"• timelog.jsonl — Margin"}
+{"start":"2026-12-21T21:27:17","end":"2026-12-21T21:27:22","app":"margin","title":"Log check — Margin"}
+{"start":"2026-12-21T21:27:22","end":"2026-12-21T21:27:27","app":"margin","title":"timelog.jsonl — Margin"}
+{"start":"2026-12-21T21:27:27","end":"2026-12-21T21:27:32","app":"margin","title":"• timelog.jsonl — Margin"}
+{"start":"2026-12-21T21:27:32","end":"2026-12-21T21:27:42","app":"margin","title":"timelog.jsonl — Margin"}
+{"start":"2026-12-21T21:27:42","end":"2026-12-21T21:27:47","app":"margin","title":"• timelog.jsonl — Margin"}
+{"start":"2026-12-21T21:27:47","end":"2026-12-21T21:27:57","app":"margin","title":"Time — Margin"}
+{"start":"2026-12-21T21:27:57","end":"2026-12-21T21:28:02","app":"firefox","title":"Startsida | Trello — Mozilla Firefox"}
+{"start":"2026-12-21T21:28:02","end":"2026-12-21T21:28:12","app":"firefox","title":"Panasonic | Tavlor | Trello — Mozilla Firefox"}
+{"start":"2026-12-21T21:28:12","end":"2026-12-21T21:29:27","app":"com.anthropic.Claude","title":"Claude"}
+{"start":"2026-12-21T21:29:27","end":"2026-12-21T21:29:32","app":"org.kde.plasmashell","title":"plasmashell"}
