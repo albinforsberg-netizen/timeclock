@@ -764,3 +764,41 @@
 {"start":"2026-12-28T16:10:08","end":"2026-12-28T16:10:48","app":"margin","title":"Time — Margin"}
 {"start":"2026-12-28T16:10:48","end":"2026-12-28T16:10:53","app":"margin","title":"Week report — Margin"}
 {"start":"2026-12-28T16:10:53","end":"2026-12-28T16:10:58","app":"margin","title":"Today — Margin"}
+{"start":"2026-12-28T16:10:58","end":"2026-12-28T16:11:33","app":"margin","title":"Time — Margin"}
+{"start":"2026-12-28T16:11:33","end":"2026-12-28T16:11:48","app":"margin","title":"timelog.jsonl — Margin"}
+{"start":"2026-12-28T16:11:48","end":"2026-12-28T16:11:53","app":"margin","title":"Time — Margin"}
+{"start":"2026-12-28T16:11:53","end":"2026-12-28T16:12:08","app":"margin","title":"Week report — Margin"}
+{"start":"2026-12-28T16:12:08","end":"2026-12-28T16:12:10","app":"margin","title":"Today — Margin"}
+{"start":"2026-12-28T16:16:33","end":"2026-12-28T16:17:08","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-28T16:17:08","end":"2026-12-28T16:17:13","app":"firefox","title":"Feed — panasonic-0s — Sentry — Mozilla Firefox"}
+{"start":"2026-12-28T16:17:13","end":"2026-12-28T16:17:18","app":"firefox","title":"Error: Didn't find connector — panasonic-0s — dxpro — Mozilla Firefox"}
+{"start":"2026-12-28T16:17:18","end":"2026-12-28T16:17:23","app":"com.anthropic.Claude","title":"getProductData timeout test — Claude"}
+{"start":"2026-12-28T16:17:23","end":"2026-12-28T16:17:28","app":"Alacritty","title":"albin-divid@cachyos-x8664:~/code/gitlab/panasonic/dxpro-designer"}
+{"start":"2026-12-28T16:17:28","end":"2026-12-28T16:17:33","app":"margin","title":"Today — Margin"}
+{"start":"2026-12-28T16:17:33","end":"2026-12-28T16:17:43","app":"com.anthropic.Claude","title":"Claude"}
+{"start":"2026-12-28T16:17:43","end":"2026-12-28T16:18:23","app":"com.anthropic.Claude","title":"DXPRO-7T regression — Claude"}
+{"start":"2026-12-28T16:18:23","end":"2026-12-28T16:18:28","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-28T16:18:28","end":"2026-12-28T16:18:38","app":"firefox","title":"Work (!224) · Merge requests · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-28T16:18:38","end":"2026-12-28T16:19:18","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-28T16:19:18","end":"2026-12-28T16:19:28","app":"Alacritty","title":"albin-divid@cachyos-x8664:~/code/gitlab/panasonic/dxpro-designer"}
+{"start":"2026-12-28T16:19:28","end":"2026-12-28T16:19:33","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-28T16:19:33","end":"2026-12-28T16:20:03","app":"firefox","title":"Work (!224) · Merge requests · panasonic / dxpro-designer · GitLab — Mozilla Firefox"}
+{"start":"2026-12-28T16:20:03","end":"2026-12-28T16:21:18","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-28T16:21:18","end":"2026-12-28T16:21:33","app":"com.anthropic.Claude","title":"DXPRO-7T regression — Claude"}
+{"start":"2026-12-28T16:21:33","end":"2026-12-28T16:21:48","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-28T16:21:48","end":"2026-12-28T16:22:03","app":"com.anthropic.Claude","title":"DXPRO-7T regression — Claude"}
+{"start":"2026-12-28T16:22:03","end":"2026-12-28T16:22:18","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-28T16:22:18","end":"2026-12-28T16:22:28","app":"org.kde.spectacle","title":"Unsaved* — Spectacle"}
+{"start":"2026-12-28T16:22:28","end":"2026-12-28T16:22:38","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-28T16:22:38","end":"2026-12-28T16:22:58","app":"com.anthropic.Claude","title":"DXPRO-7T regression — Claude"}
+{"start":"2026-12-28T16:22:58","end":"2026-12-28T16:23:03","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-28T16:23:03","end":"2026-12-28T16:24:48","app":"com.anthropic.Claude","title":"DXPRO-7T regression — Claude"}
+{"start":"2026-12-28T16:24:48","end":"2026-12-28T16:26:13","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-28T16:26:13","end":"2026-12-28T16:26:28","app":"com.anthropic.Claude","title":"DXPRO-7T regression — Claude"}
+{"start":"2026-12-28T16:26:28","end":"2026-12-28T16:26:33","app":"firefox","title":"Sentry — Mozilla Firefox"}
+{"start":"2026-12-28T16:26:33","end":"2026-12-28T16:26:43","app":"firefox","title":"error: deadlock detected — panasonic-0s — dxpro — Mozilla Firefox"}
+{"start":"2026-12-28T16:26:43","end":"2026-12-28T16:26:53","app":"firefox","title":"Feed — panasonic-0s — Sentry — Mozilla Firefox"}
+{"start":"2026-12-28T16:26:53","end":"2026-12-28T16:26:58","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
+{"start":"2026-12-28T16:32:48","end":"2026-12-28T16:33:03","app":"margin","title":"Today — Margin"}
+{"start":"2026-12-28T16:33:03","end":"2026-12-28T16:33:48","app":"code-oss","title":"product-data.test.ts (Working Tree) (product-data.test.ts) - dxpro-designer - Code - OSS"}
+{"start":"2026-12-28T16:33:48","end":"2026-12-28T16:35:38","app":"firefox","title":"DX PRO Designer — Mozilla Firefox"}
