@@ -1980,3 +1980,6 @@
 {"ev":"out","t":"2026-12-28T11:10:39","note":"Bugfixes"}
 {"ev":"in","t":"2026-12-28T11:10:39","project":"refpro"}
 {"ev":"out","t":"2026-12-28T11:44:01","note":"Oil amount fix"}
+{"ev":"in","t":"2026-12-28T11:44:01","project":"dxpro"}
+{"ev":"break","t":"2026-12-28T12:16:39"}
+{"ev":"in","t":"2026-12-28T12:59:49","project":"dxpro"}
