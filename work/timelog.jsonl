@@ -1983,4 +1983,6 @@
 {"ev":"in","t":"2026-12-28T11:44:01","project":"dxpro"}
 {"ev":"break","t":"2026-12-28T12:16:39"}
 {"ev":"in","t":"2026-12-28T12:59:49","project":"dxpro"}
-{"ev":"out","t":"2026-12-28T16:35:42","note":"Bugfixes and testing"}
+{"ev":"out","t":"2026-12-28T16:50:42","note":"Bugfixes and testing"}
+{"ev":"in","t":"2026-12-29T07:59:04","project":"dxpro"}
+{"ev":"out","t":"2026-12-29T11:08:56","note":"keycloak error check"}
