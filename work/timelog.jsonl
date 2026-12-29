@@ -1985,8 +1985,10 @@
 {"ev":"in","t":"2026-12-28T12:59:49","project":"dxpro"}
 {"ev":"out","t":"2026-12-28T16:50:42","note":"Bugfixes and testing"}
 {"ev":"in","t":"2026-12-29T07:59:04","project":"dxpro"}
-{"ev":"out","t":"2026-12-29T11:08:56","note":"keycloak error check"}
-{"ev":"in","t":"2026-12-29T11:08:57","project":"dxpro"}
+{"ev":"out","t":"2026-12-29T10:08:56","note":"keycloak error check"}
+{"ev":"in","t":"2026-12-29T10:08:57","project":"dxpro"}
 {"ev":"break","t":"2026-12-29T12:05:58"}
 {"ev":"in","t":"2026-12-29T13:00:54","project":"dxpro"}
 {"ev":"out","t":"2026-12-29T13:36:51","note":"Bugfixes"}
+{"ev":"in","t":"2026-12-29T13:36:51","project":"dxpro"}
+{"ev":"out","t":"2026-12-29T15:55:45","note":"Pipe min lenght validation"}
